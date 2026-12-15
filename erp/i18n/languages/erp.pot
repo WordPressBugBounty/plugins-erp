@@ -2,17 +2,17 @@
 # This file is distributed under the GPL2.
 msgid ""
 msgstr ""
-"Project-Id-Version: ERP 2.0.1\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-erp\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-23T18:09:13+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-15T06:13:11+00:00\n"
+"Project-Id-Version: ERP 2.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-erp\n"
 "X-Domain: erp\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #: modules/crm/views/js-templates/customer-email-note.php:50
 #: modules/crm/views/js-templates/customer-log-activity.php:45
@@ -15940,18 +15940,26 @@ msgstr ""
 msgid "Midlands"
 msgstr ""
 
-#: includes/API/ActivitiesController.php:495
+#: includes/API/ActivitiesController.php:107
+msgid "Invalid contact id."
+msgstr ""
+
+#: includes/API/ActivitiesController.php:185
+msgid "Invalid activity id."
+msgstr ""
+
+#: includes/API/ActivitiesController.php:589
 msgid "The type of activities."
 msgstr ""
 
-#: includes/API/ActivitiesController.php:500
+#: includes/API/ActivitiesController.php:594
 #: includes/API/REST_Controller.php:94
 #: modules/accounting/includes/API/EmployeesController.php:407
 #: modules/hrm/includes/API/V2/RestController.php:40
 msgid "Current page of the collection."
 msgstr ""
 
-#: includes/API/ActivitiesController.php:508
+#: includes/API/ActivitiesController.php:602
 #: includes/API/REST_Controller.php:102
 #: modules/accounting/includes/API/EmployeesController.php:415
 msgid "Maximum number of items to be returned in result set."
@@ -15960,7 +15968,7 @@ msgstr ""
 #: includes/API/AnnouncementsController.php:161
 #: includes/API/AnnouncementsController.php:299
 #: includes/API/ContactsController.php:146
-#: includes/API/ContactsController.php:225
+#: includes/API/ContactsController.php:233
 #: includes/API/ContactsGroupsController.php:145
 #: modules/accounting/includes/API/BankAccountsController.php:182
 #: modules/accounting/includes/API/BankAccountsController.php:203
@@ -16051,7 +16059,7 @@ msgid "Invalid announcement id."
 msgstr ""
 
 #: includes/API/AnnouncementsController.php:421
-#: includes/API/ContactsController.php:426
+#: includes/API/ContactsController.php:434
 #: includes/API/ContactsGroupsController.php:355
 #: modules/accounting/includes/API/BankAccountsController.php:527
 #: modules/accounting/includes/API/BillsController.php:540
@@ -16120,21 +16128,21 @@ msgstr ""
 msgid "Employees for the resource."
 msgstr ""
 
-#: includes/API/ContactsController.php:432
+#: includes/API/ContactsController.php:440
 #: modules/accounting/includes/API/CustomersController.php:644
 #: modules/accounting/includes/API/PeopleController.php:397
 #: modules/accounting/includes/API/VendorsController.php:708
 msgid "First name for the resource."
 msgstr ""
 
-#: includes/API/ContactsController.php:441
+#: includes/API/ContactsController.php:449
 #: modules/accounting/includes/API/CustomersController.php:653
 #: modules/accounting/includes/API/PeopleController.php:406
 #: modules/accounting/includes/API/VendorsController.php:717
 msgid "Last name for the resource."
 msgstr ""
 
-#: includes/API/ContactsController.php:450
+#: includes/API/ContactsController.php:458
 #: modules/accounting/includes/API/CustomersController.php:662
 #: modules/accounting/includes/API/PeopleController.php:415
 #: modules/accounting/includes/API/PeopleController.php:497
@@ -16142,78 +16150,78 @@ msgstr ""
 msgid "The email address for the resource."
 msgstr ""
 
-#: includes/API/ContactsController.php:457
+#: includes/API/ContactsController.php:465
 msgid "Company for the resource."
 msgstr ""
 
-#: includes/API/ContactsController.php:465
+#: includes/API/ContactsController.php:473
 #: modules/accounting/includes/API/PaymentsController.php:507
 #: modules/accounting/includes/API/PeopleController.php:422
 #: modules/accounting/includes/API/PeopleController.php:503
 msgid "Phone for the resource."
 msgstr ""
 
-#: includes/API/ContactsController.php:473
+#: includes/API/ContactsController.php:481
 msgid "Mobile for the resource."
 msgstr ""
 
-#: includes/API/ContactsController.php:481
+#: includes/API/ContactsController.php:489
 #: modules/accounting/includes/API/PeopleController.php:430
 msgid "Other for the resource."
 msgstr ""
 
-#: includes/API/ContactsController.php:489
+#: includes/API/ContactsController.php:497
 #: modules/accounting/includes/API/PeopleController.php:438
 msgid "Website of the resource."
 msgstr ""
 
-#: includes/API/ContactsController.php:495
+#: includes/API/ContactsController.php:503
 #: modules/accounting/includes/API/CustomersController.php:707
 #: modules/accounting/includes/API/VendorsController.php:771
 msgid "Fax of the resource."
 msgstr ""
 
-#: includes/API/ContactsController.php:503
+#: includes/API/ContactsController.php:511
 #: modules/accounting/includes/API/CustomersController.php:699
 #: modules/accounting/includes/API/PeopleController.php:444
 #: modules/accounting/includes/API/VendorsController.php:763
 msgid "Notes of the resource."
 msgstr ""
 
-#: includes/API/ContactsController.php:511
 #: includes/API/ContactsController.php:519
+#: includes/API/ContactsController.php:527
 msgid "Street 1 of the resource."
 msgstr ""
 
-#: includes/API/ContactsController.php:527
+#: includes/API/ContactsController.php:535
 msgid "City of the resource."
 msgstr ""
 
-#: includes/API/ContactsController.php:535
+#: includes/API/ContactsController.php:543
 msgid "State of the resource."
 msgstr ""
 
-#: includes/API/ContactsController.php:543
+#: includes/API/ContactsController.php:551
 msgid "Postal Code of the resource."
 msgstr ""
 
-#: includes/API/ContactsController.php:551
+#: includes/API/ContactsController.php:559
 msgid "Country of the resource."
 msgstr ""
 
-#: includes/API/ContactsController.php:559
+#: includes/API/ContactsController.php:567
 msgid "Currency of the resource."
 msgstr ""
 
-#: includes/API/ContactsController.php:567
+#: includes/API/ContactsController.php:575
 msgid "Type of the resource."
 msgstr ""
 
-#: includes/API/ContactsController.php:575
+#: includes/API/ContactsController.php:583
 msgid "Owner of the resource."
 msgstr ""
 
-#: includes/API/ContactsController.php:581
+#: includes/API/ContactsController.php:589
 msgid "Life stage of the resource."
 msgstr ""
 
@@ -16311,6 +16319,7 @@ msgstr ""
 
 #: includes/Admin/AddProMenu.php:165
 #: includes/Admin/AdminMenu.php:129
+#: modules/hrm/assets/dist-react/649.js:7
 msgid "Tools"
 msgstr ""
 
@@ -16326,6 +16335,7 @@ msgstr ""
 #: includes/Settings/assets/src/components/menu/SettingsMenu.vue:3
 #: modules/accounting/includes/Classes/Admin.php:155
 #: wp-erp.php:359
+#: modules/hrm/assets/dist-react/649.js:7
 #: modules/hrm/assets/dist-react/employees.js:3
 msgid "Settings"
 msgstr ""
@@ -16364,10 +16374,11 @@ msgstr ""
 #: modules/crm/includes/Admin/AdminMenu.php:63
 #: modules/crm/views/reports.php:2
 #: modules/hrm/includes/Admin/AdminMenu.php:113
+#: modules/hrm/includes/MCP/Access.php:82
 #: modules/hrm/views/employee/empty-employee.php:169
 #: modules/hrm/views/reporting.php:2
-#: modules/hrm/assets/dist-react/490.js:1
-#: modules/hrm/assets/dist-react/490.js:3
+#: modules/hrm/assets/dist-react/958.js:1
+#: modules/hrm/assets/dist-react/958.js:3
 #: modules/hrm/assets/dist-react/employees.js:2
 #: modules/hrm/assets/dist-react/employees.js:3
 msgid "Reports"
@@ -16601,9 +16612,9 @@ msgstr ""
 #: modules/hrm/includes/LeavePolicyNameListTable.php:151
 #: modules/hrm/includes/functions-leave.php:200
 #: modules/hrm/includes/functions-leave.php:1094
-#: modules/hrm/includes/functions-leave.php:1792
-#: modules/hrm/includes/functions-leave.php:1807
-#: modules/hrm/includes/functions-leave.php:2141
+#: modules/hrm/includes/functions-leave.php:1813
+#: modules/hrm/includes/functions-leave.php:1828
+#: modules/hrm/includes/functions-leave.php:2162
 msgid "You do not have sufficient permissions to do this action"
 msgstr ""
 
@@ -16853,21 +16864,21 @@ msgstr ""
 #: modules/accounting/assets/src/admin/components/dashboard/Chart.vue:8
 #: modules/hrm/includes/functions-dashboard-widgets.php:262
 #: modules/hrm/assets/dist-react/139.js:1
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/503.js:7
 #: modules/hrm/assets/dist-react/575.js:12
 #: modules/hrm/assets/dist-react/813.js:2
 #: modules/hrm/assets/dist-react/910.js:8
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "This Month"
 msgstr ""
 
 #: includes/Admin/AuditlogListTable.php:104
 #: modules/accounting/assets/src/admin/components/dashboard/Chart.vue:9
 #: modules/hrm/assets/dist-react/139.js:1
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/503.js:7
 #: modules/hrm/assets/dist-react/575.js:12
 #: modules/hrm/assets/dist-react/910.js:8
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "Last Month"
 msgstr ""
 
@@ -16885,20 +16896,20 @@ msgstr ""
 #: modules/accounting/assets/src/admin/components/dashboard/Chart.vue:12
 #: modules/crm/includes/functions-reporting.php:158
 #: modules/hrm/assets/dist-react/139.js:1
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/503.js:7
 #: modules/hrm/assets/dist-react/575.js:12
 #: modules/hrm/assets/dist-react/910.js:8
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "This Year"
 msgstr ""
 
 #: includes/Admin/AuditlogListTable.php:108
 #: modules/accounting/assets/src/admin/components/dashboard/Chart.vue:13
 #: modules/hrm/assets/dist-react/139.js:1
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/503.js:7
 #: modules/hrm/assets/dist-react/575.js:12
 #: modules/hrm/assets/dist-react/910.js:8
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "Last Year"
 msgstr ""
 
@@ -16906,7 +16917,7 @@ msgstr ""
 #: modules/crm/includes/functions-reporting.php:159
 #: modules/hrm/includes/LeaveReportEmployeeBased.php:74
 #: modules/hrm/includes/LeaveRequestsListTable.php:625
-#: modules/hrm/assets/dist-react/490.js:3
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "Custom"
 msgstr ""
 
@@ -16985,7 +16996,9 @@ msgstr ""
 #: modules/hrm/views/js-templates/new-employee.php:505
 #: modules/hrm/assets/dist-react/99.js:1
 #: modules/hrm/assets/dist-react/573.js:4
+#: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/785.js:4
+#: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Country"
 msgstr ""
 
@@ -17192,9 +17205,9 @@ msgstr ""
 #: modules/hrm/includes/functions-leave.php:852
 #: modules/hrm/includes/functions-leave.php:853
 #: modules/hrm/includes/functions-leave.php:854
-#: modules/hrm/includes/functions-leave.php:2194
-#: modules/hrm/includes/functions-leave.php:2218
-#: modules/hrm/includes/functions-leave.php:3109
+#: modules/hrm/includes/functions-leave.php:2215
+#: modules/hrm/includes/functions-leave.php:2239
+#: modules/hrm/includes/functions-leave.php:3130
 #: modules/hrm/views/leave/leave-entitlements.php:80
 #: modules/hrm/views/leave/leave-entitlements.php:95
 #: modules/hrm/views/leave/leave-entitlements.php:109
@@ -17302,7 +17315,9 @@ msgstr ""
 #: modules/hrm/views/js-templates/new-employee.php:497
 #: modules/hrm/assets/dist-react/99.js:1
 #: modules/hrm/assets/dist-react/573.js:4
+#: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/785.js:4
+#: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "City"
 msgstr ""
 
@@ -17471,7 +17486,9 @@ msgstr ""
 #: modules/hrm/views/js-templates/new-employee.php:466
 #: modules/hrm/assets/dist-react/99.js:1
 #: modules/hrm/assets/dist-react/573.js:4
+#: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/785.js:4
+#: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Website"
 msgstr ""
 
@@ -17660,7 +17677,7 @@ msgid "Locations"
 msgstr ""
 
 #: includes/Admin/views/company.php:30
-#: modules/hrm/HRM.php:265
+#: modules/hrm/HRM.php:269
 #: modules/hrm/assets/dist-react/99.js:1
 msgid "New Location"
 msgstr ""
@@ -17785,7 +17802,7 @@ msgstr ""
 #: includes/Framework/views/status-report.php:48
 #: includes/Scripts.php:171
 #: includes/WeDevsERPInstaller.php:2163
-#: modules/hrm/HRM.php:420
+#: modules/hrm/HRM.php:424
 #: modules/hrm/views/dashboard.php:2
 msgid "HR Management"
 msgstr ""
@@ -17982,6 +17999,7 @@ msgstr ""
 #: includes/Settings/assets/src/components/layouts/BaseContentLayout.vue:128
 #: includes/Settings/assets/src/components/license/License.vue:34
 #: modules/hrm/assets/dist-react/99.js:1
+#: modules/hrm/assets/dist-react/649.js:5
 #: modules/hrm/assets/dist-react/667.js:1
 msgid "Save Changes"
 msgstr ""
@@ -18104,7 +18122,6 @@ msgstr ""
 #: modules/hrm/views/employee/tab-leave.php:136
 #: modules/hrm/views/reporting/headcount.php:156
 #: modules/hrm/assets/dist-react/139.js:1
-#: modules/hrm/assets/dist-react/490.js:2
 #: modules/hrm/assets/dist-react/573.js:4
 #: modules/hrm/assets/dist-react/573.js:8
 #: modules/hrm/assets/dist-react/573.js:13
@@ -18116,6 +18133,7 @@ msgstr ""
 #: modules/hrm/assets/dist-react/785.js:8
 #: modules/hrm/assets/dist-react/785.js:13
 #: modules/hrm/assets/dist-react/910.js:5
+#: modules/hrm/assets/dist-react/958.js:2
 #: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Status"
 msgstr ""
@@ -18189,17 +18207,18 @@ msgstr ""
 #: includes/Framework/views/status-report.php:52
 #: modules/accounting/assets/src/admin/components/people/Employees.vue:4
 #: modules/accounting/includes/Classes/Admin.php:83
+#: modules/hrm/includes/MCP/Access.php:62
 #: modules/hrm/includes/functions.php:580
 #: modules/hrm/views/dashboard-badge.php:43
 #: modules/hrm/views/dashboard.php:20
 #: modules/hrm/assets/dist-react/139.js:1
 #: modules/hrm/assets/dist-react/406.js:1
-#: modules/hrm/assets/dist-react/490.js:1
 #: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/633.js:5
 #: modules/hrm/assets/dist-react/813.js:1
 #: modules/hrm/assets/dist-react/813.js:2
 #: modules/hrm/assets/dist-react/950.js:1
+#: modules/hrm/assets/dist-react/958.js:1
 #: modules/hrm/assets/dist-react/employees.js:2
 msgid "Employees"
 msgstr ""
@@ -18222,6 +18241,8 @@ msgstr ""
 #: modules/crm/views/company/single.php:97
 #: modules/crm/views/contact/single.php:100
 #: modules/hrm/views/employee/tab-general.php:108
+#: modules/hrm/assets/dist-react/633.js:3
+#: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "State"
 msgstr ""
 
@@ -19133,11 +19154,10 @@ msgstr ""
 #: modules/hrm/views/js-templates/dependents.php:5
 #: modules/hrm/views/reporting/headcount.php:151
 #: modules/hrm/assets/dist-react/406.js:1
-#: modules/hrm/assets/dist-react/490.js:2
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/573.js:2
 #: modules/hrm/assets/dist-react/575.js:1
 #: modules/hrm/assets/dist-react/575.js:8
+#: modules/hrm/assets/dist-react/649.js:5
 #: modules/hrm/assets/dist-react/667.js:1
 #: modules/hrm/assets/dist-react/704.js:1
 #: modules/hrm/assets/dist-react/704.js:2
@@ -19148,6 +19168,9 @@ msgstr ""
 #: modules/hrm/assets/dist-react/910.js:1
 #: modules/hrm/assets/dist-react/910.js:8
 #: modules/hrm/assets/dist-react/950.js:1
+#: modules/hrm/assets/dist-react/958.js:1
+#: modules/hrm/assets/dist-react/958.js:2
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "Name"
 msgstr ""
 
@@ -19311,7 +19334,7 @@ msgstr ""
 #: modules/crm/CRM.php:235
 #: modules/crm/assets/js/crm-contacts.js:740
 #: modules/crm/views/edit-subscription-form.php:27
-#: modules/hrm/HRM.php:276
+#: modules/hrm/HRM.php:280
 #: modules/hrm/views/leave/new-policy.php:23
 #: modules/hrm/views/leave/policy-name.php:8
 #: modules/hrm/assets/dist-react/139.js:1
@@ -19325,7 +19348,7 @@ msgstr ""
 #: includes/Scripts.php:188
 #: modules/crm/CRM.php:239
 #: modules/crm/CRM.php:261
-#: modules/hrm/HRM.php:299
+#: modules/hrm/HRM.php:303
 #: modules/hrm/assets/dist-react/633.js:3
 msgid "Are you sure?"
 msgstr ""
@@ -20132,11 +20155,12 @@ msgstr ""
 #: modules/crm/views/js-templates/customer-newnote.php:42
 #: modules/crm/views/js-templates/customer-schedule-note.php:141
 #: modules/crm/views/js-templates/customer-tasks-note.php:68
-#: modules/hrm/HRM.php:326
+#: modules/hrm/HRM.php:330
 #: modules/hrm/assets/js/requests.js:582
 #: modules/hrm/includes/AnnouncementListTable.php:271
 #: modules/hrm/includes/EmployeeListTable.php:93
 #: modules/hrm/includes/LeaveRequestsListTable.php:666
+#: modules/hrm/includes/MCP/OAuth.php:802
 #: modules/hrm/includes/functions-employee.php:1699
 #: modules/hrm/includes/functions-employee.php:1784
 #: modules/hrm/views/requests.php:42
@@ -20269,6 +20293,7 @@ msgstr ""
 #: modules/hrm/assets/dist-react/575.js:8
 #: modules/hrm/assets/dist-react/575.js:9
 #: modules/hrm/assets/dist-react/575.js:11
+#: modules/hrm/assets/dist-react/649.js:7
 #: modules/hrm/assets/dist-react/704.js:2
 #: modules/hrm/assets/dist-react/763.js:1
 #: modules/hrm/assets/dist-react/763.js:2
@@ -20332,9 +20357,7 @@ msgstr ""
 #: modules/crm/views/contact-groups.php:20
 #: modules/hrm/views/employee.php:36
 #: modules/hrm/assets/dist-react/139.js:1
-#: modules/hrm/assets/dist-react/575.js:8
 #: modules/hrm/assets/dist-react/633.js:3
-#: modules/hrm/assets/dist-react/910.js:8
 #: modules/hrm/assets/dist-react/employees.js:2
 msgid "Search"
 msgstr ""
@@ -21492,7 +21515,7 @@ msgid "What's New"
 msgstr ""
 
 #: includes/functions.php:4511
-#: modules/hrm/includes/API/V2/EmployeesController.php:294
+#: modules/hrm/includes/API/V2/EmployeesController.php:307
 msgid "File size cannot be greater than 2MB."
 msgstr ""
 
@@ -21527,8 +21550,8 @@ msgid "Available Balance"
 msgstr ""
 
 #: modules/accounting/assets/src/admin/components/bank-accounts/BankAccounts.vue:68
-#: modules/hrm/HRM.php:315
-#: modules/hrm/includes/functions-leave.php:3090
+#: modules/hrm/HRM.php:319
+#: modules/hrm/includes/functions-leave.php:3111
 msgid "No data found."
 msgstr ""
 
@@ -21715,6 +21738,7 @@ msgstr ""
 #: modules/accounting/includes/views/transactions/invoice-readonly.php:95
 #: modules/accounting/includes/views/transactions/invoice-readonly.php:157
 #: modules/crm/views/reports/activity-report.php:57
+#: modules/hrm/includes/API/V2/ReportsController.php:351
 #: modules/hrm/assets/dist-react/722.js:1
 #: modules/hrm/assets/dist-react/911.js:1
 msgid "Total"
@@ -22110,7 +22134,7 @@ msgstr ""
 #: modules/accounting/assets/src/admin/components/chart-accounts/ChartOfAccounts.vue:107
 #: modules/crm/views/reports/activity-report.php:40
 #: modules/hrm/views/reporting/gender-profile.php:50
-#: modules/hrm/assets/dist-react/490.js:1
+#: modules/hrm/assets/dist-react/958.js:1
 msgid "Count"
 msgstr ""
 
@@ -22731,7 +22755,6 @@ msgstr ""
 #: modules/hrm/views/js-templates/job-info.php:6
 #: modules/hrm/views/reporting/salary-history.php:19
 #: modules/hrm/assets/dist-react/139.js:1
-#: modules/hrm/assets/dist-react/490.js:2
 #: modules/hrm/assets/dist-react/503.js:1
 #: modules/hrm/assets/dist-react/503.js:3
 #: modules/hrm/assets/dist-react/573.js:4
@@ -22743,6 +22766,7 @@ msgstr ""
 #: modules/hrm/assets/dist-react/785.js:8
 #: modules/hrm/assets/dist-react/785.js:9
 #: modules/hrm/assets/dist-react/785.js:13
+#: modules/hrm/assets/dist-react/958.js:2
 msgid "Date"
 msgstr ""
 
@@ -22784,11 +22808,11 @@ msgid "Opening Balances"
 msgstr ""
 
 #: modules/accounting/assets/src/admin/components/opening-balance/OpeningBalance.vue:18
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/575.js:2
 #: modules/hrm/assets/dist-react/704.js:2
 #: modules/hrm/assets/dist-react/813.js:4
 #: modules/hrm/assets/dist-react/910.js:2
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "Financial Year"
 msgstr ""
 
@@ -23024,9 +23048,6 @@ msgstr ""
 #: modules/hrm/views/reporting/gender-profile.php:84
 #: modules/hrm/views/reporting/headcount.php:154
 #: modules/hrm/assets/dist-react/99.js:1
-#: modules/hrm/assets/dist-react/490.js:1
-#: modules/hrm/assets/dist-react/490.js:2
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/573.js:4
 #: modules/hrm/assets/dist-react/575.js:2
 #: modules/hrm/assets/dist-react/575.js:5
@@ -23036,6 +23057,9 @@ msgstr ""
 #: modules/hrm/assets/dist-react/813.js:4
 #: modules/hrm/assets/dist-react/910.js:2
 #: modules/hrm/assets/dist-react/910.js:5
+#: modules/hrm/assets/dist-react/958.js:1
+#: modules/hrm/assets/dist-react/958.js:2
+#: modules/hrm/assets/dist-react/958.js:3
 #: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Department"
 msgstr ""
@@ -23048,7 +23072,6 @@ msgstr ""
 #: modules/hrm/views/dashboard.php:47
 #: modules/hrm/views/leave/leave-entitlements.php:101
 #: modules/hrm/views/leave/new-policy.php:210
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/573.js:4
 #: modules/hrm/assets/dist-react/575.js:2
 #: modules/hrm/assets/dist-react/575.js:5
@@ -23058,6 +23081,7 @@ msgstr ""
 #: modules/hrm/assets/dist-react/813.js:4
 #: modules/hrm/assets/dist-react/910.js:2
 #: modules/hrm/assets/dist-react/910.js:5
+#: modules/hrm/assets/dist-react/958.js:3
 #: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Designation"
 msgstr ""
@@ -23181,7 +23205,7 @@ msgstr ""
 #: modules/crm/CRM.php:327
 #: modules/crm/views/company.php:32
 #: modules/crm/views/contact.php:44
-#: modules/hrm/HRM.php:283
+#: modules/hrm/HRM.php:287
 #: modules/hrm/views/employee.php:18
 #: modules/hrm/views/employee.php:19
 #: modules/hrm/assets/dist-react/503.js:4
@@ -23297,6 +23321,8 @@ msgstr ""
 #: modules/crm/includes/functions-customer.php:3363
 #: modules/crm/views/company/single.php:94
 #: modules/crm/views/contact/single.php:97
+#: modules/hrm/assets/dist-react/633.js:3
+#: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Street 1"
 msgstr ""
 
@@ -23306,6 +23332,8 @@ msgstr ""
 #: modules/crm/includes/functions-customer.php:3368
 #: modules/crm/views/company/single.php:95
 #: modules/crm/views/contact/single.php:98
+#: modules/hrm/assets/dist-react/633.js:3
+#: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Street 2"
 msgstr ""
 
@@ -25215,6 +25243,7 @@ msgstr ""
 
 #: modules/accounting/includes/Classes/AccountingTutorial.php:297
 #: modules/hrm/assets/dist-react/170.js:1
+#: modules/hrm/assets/dist-react/649.js:4
 #: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Next"
 msgstr ""
@@ -25933,14 +25962,14 @@ msgstr ""
 
 #: modules/crm/CRM.php:237
 #: modules/crm/views/js-templates/new-customer.php:25
-#: modules/hrm/HRM.php:297
+#: modules/hrm/HRM.php:301
 #: modules/hrm/views/js-templates/new-employee.php:17
 #: modules/hrm/assets/dist-react/99.js:1
 msgid "Upload Photo"
 msgstr ""
 
 #: modules/crm/CRM.php:238
-#: modules/hrm/HRM.php:298
+#: modules/hrm/HRM.php:302
 msgid "Set Photo"
 msgstr ""
 
@@ -25981,7 +26010,7 @@ msgid "WP User created successfully"
 msgstr ""
 
 #: modules/crm/CRM.php:251
-#: modules/hrm/HRM.php:313
+#: modules/hrm/HRM.php:317
 msgid "Please fill all the required fields. You have {count} required field(s) empty. Check the Advanced Fields if necessary."
 msgstr ""
 
@@ -27391,6 +27420,8 @@ msgstr ""
 #: modules/crm/includes/functions-customer.php:3383
 #: modules/crm/views/company/single.php:99
 #: modules/crm/views/contact/single.php:102
+#: modules/hrm/assets/dist-react/633.js:3
+#: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Postal Code"
 msgstr ""
 
@@ -27710,6 +27741,7 @@ msgid "at"
 msgstr ""
 
 #: modules/crm/includes/functions-dashboard.php:121
+#: modules/hrm/assets/dist-react/649.js:3
 msgid "Details"
 msgstr ""
 
@@ -27848,10 +27880,10 @@ msgstr ""
 
 #: modules/crm/includes/functions-reporting.php:115
 #: modules/crm/views/activities.php:17
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/575.js:5
 #: modules/hrm/assets/dist-react/704.js:2
 #: modules/hrm/assets/dist-react/910.js:5
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "All Types"
 msgstr ""
 
@@ -28309,7 +28341,7 @@ msgstr ""
 #: modules/hrm/includes/LeaveRequestsListTable.php:145
 #: modules/hrm/includes/LeaveRequestsListTable.php:160
 #: modules/hrm/includes/LeaveRequestsListTable.php:163
-#: modules/hrm/includes/functions-leave.php:3076
+#: modules/hrm/includes/functions-leave.php:3097
 #: modules/hrm/views/employee/tab-leave.php:42
 #: modules/hrm/views/employee/tab-leave.php:44
 #: modules/hrm/views/js-templates/leave-days.php:7
@@ -28675,24 +28707,24 @@ msgstr ""
 
 #. translators: 1: required WP ERP Pro version, 2: installed WP ERP Pro
 #. version.
-#: modules/hrm/HRM.php:167
+#: modules/hrm/HRM.php:171
 msgid "WP ERP needs WP ERP Pro %1$s or newer, and you have %2$s. Pro features that use the HR REST API (HR Frontend, Attendance, Document Manager, Recruitment and the mobile app) will not work until you update WP ERP Pro."
 msgstr ""
 
-#: modules/hrm/HRM.php:169
+#: modules/hrm/HRM.php:173
 msgid "an older version"
 msgstr ""
 
 #. translators: %s: installed WP ERP Pro version.
-#: modules/hrm/HRM.php:174
+#: modules/hrm/HRM.php:178
 msgid "WP ERP Pro %s is missing its HR REST API files. Pro features that use it (HR Frontend, Attendance, Document Manager, Recruitment and the mobile app) will not work until you reinstall WP ERP Pro."
 msgstr ""
 
-#: modules/hrm/HRM.php:263
+#: modules/hrm/HRM.php:267
 msgid "New Department"
 msgstr ""
 
-#: modules/hrm/HRM.php:264
+#: modules/hrm/HRM.php:268
 #: modules/hrm/assets/dist-react/99.js:1
 #: modules/hrm/assets/dist-react/406.js:1
 #: modules/hrm/assets/dist-react/573.js:1
@@ -28700,11 +28732,11 @@ msgstr ""
 msgid "Create Department"
 msgstr ""
 
-#: modules/hrm/HRM.php:266
+#: modules/hrm/HRM.php:270
 msgid "Create Location"
 msgstr ""
 
-#: modules/hrm/HRM.php:267
+#: modules/hrm/HRM.php:271
 #: modules/hrm/assets/dist-react/99.js:1
 #: modules/hrm/assets/dist-react/406.js:1
 #: modules/hrm/assets/dist-react/573.js:1
@@ -28712,11 +28744,11 @@ msgstr ""
 msgid "Update Department"
 msgstr ""
 
-#: modules/hrm/HRM.php:268
+#: modules/hrm/HRM.php:272
 msgid "New Designation"
 msgstr ""
 
-#: modules/hrm/HRM.php:269
+#: modules/hrm/HRM.php:273
 #: modules/hrm/assets/dist-react/99.js:1
 #: modules/hrm/assets/dist-react/573.js:1
 #: modules/hrm/assets/dist-react/785.js:1
@@ -28724,7 +28756,7 @@ msgstr ""
 msgid "Create Designation"
 msgstr ""
 
-#: modules/hrm/HRM.php:270
+#: modules/hrm/HRM.php:274
 #: modules/hrm/assets/dist-react/99.js:1
 #: modules/hrm/assets/dist-react/573.js:1
 #: modules/hrm/assets/dist-react/785.js:1
@@ -28732,26 +28764,26 @@ msgstr ""
 msgid "Update Designation"
 msgstr ""
 
-#: modules/hrm/HRM.php:271
+#: modules/hrm/HRM.php:275
 msgid "New Employee"
 msgstr ""
 
-#: modules/hrm/HRM.php:272
+#: modules/hrm/HRM.php:276
 #: modules/hrm/assets/dist-react/99.js:1
 msgid "Create Employee"
 msgstr ""
 
-#: modules/hrm/HRM.php:273
+#: modules/hrm/HRM.php:277
 msgid "Update Employee"
 msgstr ""
 
-#: modules/hrm/HRM.php:274
+#: modules/hrm/HRM.php:278
 #: modules/hrm/assets/dist-react/573.js:4
 #: modules/hrm/assets/dist-react/785.js:4
 msgid "Employment Status"
 msgstr ""
 
-#: modules/hrm/HRM.php:275
+#: modules/hrm/HRM.php:279
 #: modules/hrm/includes/EmployeeListTable.php:81
 #: modules/hrm/includes/EmployeeListTable.php:186
 #: modules/hrm/views/employee/tab-job.php:58
@@ -28759,14 +28791,14 @@ msgstr ""
 #: modules/hrm/views/employee/tab-job.php:68
 #: modules/hrm/views/js-templates/employment-type-history-edit.php:20
 #: modules/hrm/views/js-templates/employment-type.php:18
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/573.js:4
 #: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/785.js:4
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "Employment Type"
 msgstr ""
 
-#: modules/hrm/HRM.php:277
+#: modules/hrm/HRM.php:281
 #: modules/hrm/includes/EntitlementListTable.php:37
 #: modules/hrm/includes/LeaveRequestsListTable.php:575
 #: modules/hrm/views/leave/leave-entitlements.php:154
@@ -28779,7 +28811,7 @@ msgstr ""
 msgid "Leave Policy"
 msgstr ""
 
-#: modules/hrm/HRM.php:278
+#: modules/hrm/HRM.php:282
 #: modules/hrm/assets/dist-react/575.js:2
 #: modules/hrm/assets/dist-react/704.js:2
 #: modules/hrm/assets/dist-react/813.js:4
@@ -28787,37 +28819,37 @@ msgstr ""
 msgid "Create Policy"
 msgstr ""
 
-#: modules/hrm/HRM.php:279
+#: modules/hrm/HRM.php:283
 #: modules/hrm/views/leave/holiday.php:252
 #: modules/hrm/assets/dist-react/170.js:1
 #: modules/hrm/assets/dist-react/813.js:1
 msgid "Holiday"
 msgstr ""
 
-#: modules/hrm/HRM.php:280
+#: modules/hrm/HRM.php:284
 #: modules/hrm/assets/dist-react/503.js:1
 msgid "Create Holiday"
 msgstr ""
 
-#: modules/hrm/HRM.php:281
+#: modules/hrm/HRM.php:285
 #: modules/hrm/assets/dist-react/503.js:1
 msgid "Update Holiday"
 msgstr ""
 
-#: modules/hrm/HRM.php:282
+#: modules/hrm/HRM.php:286
 #: modules/hrm/assets/dist-react/503.js:1
 msgid "Import Holidays"
 msgstr ""
 
-#: modules/hrm/HRM.php:284
+#: modules/hrm/HRM.php:288
 msgid "Leave Request"
 msgstr ""
 
-#: modules/hrm/HRM.php:285
+#: modules/hrm/HRM.php:289
 msgid "Send Leave Request"
 msgstr ""
 
-#: modules/hrm/HRM.php:286
+#: modules/hrm/HRM.php:290
 #: modules/hrm/views/employee/single.php:128
 #: modules/hrm/assets/dist-react/573.js:4
 #: modules/hrm/assets/dist-react/633.js:3
@@ -28826,124 +28858,124 @@ msgstr ""
 msgid "Terminate"
 msgstr ""
 
-#: modules/hrm/HRM.php:287
+#: modules/hrm/HRM.php:291
 msgid "Approve Reason"
 msgstr ""
 
-#: modules/hrm/HRM.php:288
+#: modules/hrm/HRM.php:292
 msgid "Reject Reason"
 msgstr ""
 
-#: modules/hrm/HRM.php:289
+#: modules/hrm/HRM.php:293
 msgid "Approve Request"
 msgstr ""
 
-#: modules/hrm/HRM.php:290
+#: modules/hrm/HRM.php:294
 msgid "Reject Request"
 msgstr ""
 
-#: modules/hrm/HRM.php:291
+#: modules/hrm/HRM.php:295
 msgid "Sorry, this employee is already terminated"
 msgstr ""
 
-#: modules/hrm/HRM.php:292
+#: modules/hrm/HRM.php:296
 msgid "Sorry, this employee is already active"
 msgstr ""
 
-#: modules/hrm/HRM.php:293
+#: modules/hrm/HRM.php:297
 msgid "The selected option is already active. Try different one."
 msgstr ""
 
-#: modules/hrm/HRM.php:294
+#: modules/hrm/HRM.php:298
 msgid "Sent To Details"
 msgstr ""
 
-#: modules/hrm/HRM.php:300
+#: modules/hrm/HRM.php:304
 msgid "Are you sure to delete this department?"
 msgstr ""
 
-#: modules/hrm/HRM.php:301
+#: modules/hrm/HRM.php:305
 msgid "Are you sure to delete this designation?"
 msgstr ""
 
-#: modules/hrm/HRM.php:302
+#: modules/hrm/HRM.php:306
 msgid "If you delete this policy, the leave entitlements and requests related to it will also be deleted. Are you sure to delete this policy?"
 msgstr ""
 
-#: modules/hrm/HRM.php:303
+#: modules/hrm/HRM.php:307
 msgid "Are you sure to delete this Holiday?"
 msgstr ""
 
-#: modules/hrm/HRM.php:304
+#: modules/hrm/HRM.php:308
 msgid "Are you sure to delete this employee?"
 msgstr ""
 
-#: modules/hrm/HRM.php:305
+#: modules/hrm/HRM.php:309
 msgid "Are you sure to restore this employee?"
 msgstr ""
 
-#: modules/hrm/HRM.php:306
+#: modules/hrm/HRM.php:310
 msgid "Are you sure to delete this employee note?"
 msgstr ""
 
-#: modules/hrm/HRM.php:307
+#: modules/hrm/HRM.php:311
 msgid "Are you sure to delete this Entitlement? If yes, then all leave request under this entitlement also permanently deleted"
 msgstr ""
 
-#: modules/hrm/HRM.php:308
+#: modules/hrm/HRM.php:312
 msgid "Are you sure to permanently delete this Request?"
 msgstr ""
 
-#: modules/hrm/HRM.php:309
+#: modules/hrm/HRM.php:313
 msgid "This user already exists, Do you want to make this user as a employee?"
 msgstr ""
 
-#: modules/hrm/HRM.php:310
+#: modules/hrm/HRM.php:314
 msgid "This employee already exists"
 msgstr ""
 
-#: modules/hrm/HRM.php:311
+#: modules/hrm/HRM.php:315
 msgid "Employee successfully created"
 msgstr ""
 
-#: modules/hrm/HRM.php:312
+#: modules/hrm/HRM.php:316
 msgid "Click to create employee"
 msgstr ""
 
-#: modules/hrm/HRM.php:314
+#: modules/hrm/HRM.php:318
 msgid "Double click on the item to edit it"
 msgstr ""
 
-#: modules/hrm/HRM.php:316
+#: modules/hrm/HRM.php:320
 msgid "Please create entitlement first"
 msgstr ""
 
-#: modules/hrm/HRM.php:320
+#: modules/hrm/HRM.php:324
 msgid "Create Entitlement"
 msgstr ""
 
-#: modules/hrm/HRM.php:322
+#: modules/hrm/HRM.php:326
 msgid "Invalid filter data"
 msgstr ""
 
-#: modules/hrm/HRM.php:323
+#: modules/hrm/HRM.php:327
 msgid "Start date must be earlier than End date"
 msgstr ""
 
-#: modules/hrm/HRM.php:324
+#: modules/hrm/HRM.php:328
 msgid "Are you sure to delete this leave type?"
 msgstr ""
 
-#: modules/hrm/HRM.php:325
+#: modules/hrm/HRM.php:329
 msgid "Are you sure to delete these leave types?"
 msgstr ""
 
-#: modules/hrm/HRM.php:327
+#: modules/hrm/HRM.php:331
 #: modules/hrm/assets/js/requests.js:574
 msgid "Yes, Delete"
 msgstr ""
 
-#: modules/hrm/HRM.php:401
+#: modules/hrm/HRM.php:405
 #: modules/hrm/assets/js/requests.js:131
 #: modules/hrm/includes/Admin/Enqueue.php:269
 #: modules/hrm/includes/functions-capabilities.php:43
@@ -28952,7 +28984,6 @@ msgstr ""
 #: modules/hrm/views/leave/new-request.php:55
 #: modules/hrm/views/reporting/salary-history.php:18
 #: modules/hrm/assets/dist-react/79.js:1
-#: modules/hrm/assets/dist-react/490.js:2
 #: modules/hrm/assets/dist-react/573.js:4
 #: modules/hrm/assets/dist-react/573.js:13
 #: modules/hrm/assets/dist-react/573.js:15
@@ -28970,15 +29001,15 @@ msgstr ""
 #: modules/hrm/assets/dist-react/910.js:2
 #: modules/hrm/assets/dist-react/910.js:5
 #: modules/hrm/assets/dist-react/911.js:1
+#: modules/hrm/assets/dist-react/958.js:2
 #: modules/hrm/assets/dist-react/employees.js:2
 msgid "Employee"
 msgstr ""
 
-#: modules/hrm/HRM.php:402
+#: modules/hrm/HRM.php:406
 #: modules/hrm/assets/dist-react/79.js:1
 #: modules/hrm/assets/dist-react/139.js:1
 #: modules/hrm/assets/dist-react/406.js:1
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/503.js:5
 #: modules/hrm/assets/dist-react/575.js:5
 #: modules/hrm/assets/dist-react/575.js:8
@@ -28989,6 +29020,7 @@ msgstr ""
 #: modules/hrm/assets/dist-react/910.js:5
 #: modules/hrm/assets/dist-react/910.js:8
 #: modules/hrm/assets/dist-react/950.js:1
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "Clear"
 msgstr ""
 
@@ -29039,6 +29071,7 @@ msgstr ""
 #: modules/hrm/views/js-templates/leave-reject.php:5
 #: modules/hrm/views/js-templates/new-leave-request.php:79
 #: modules/hrm/views/leave/new-request.php:107
+#: modules/hrm/assets/dist-react/170.js:1
 #: modules/hrm/assets/dist-react/573.js:4
 #: modules/hrm/assets/dist-react/573.js:7
 #: modules/hrm/assets/dist-react/573.js:8
@@ -29055,6 +29088,7 @@ msgstr ""
 #: modules/hrm/assets/dist-react/785.js:8
 #: modules/hrm/assets/dist-react/785.js:13
 #: modules/hrm/assets/dist-react/785.js:15
+#: modules/hrm/assets/dist-react/813.js:4
 #: modules/hrm/assets/dist-react/813.js:5
 #: modules/hrm/assets/dist-react/910.js:3
 #: modules/hrm/assets/dist-react/910.js:5
@@ -29091,12 +29125,12 @@ msgstr ""
 #: modules/hrm/assets/js/requests.js:173
 #: modules/hrm/assets/js/requests.js:182
 #: modules/hrm/includes/API/V2/LeaveCalendarController.php:269
-#: modules/hrm/includes/API/V2/LeaveRequestsController.php:873
-#: modules/hrm/includes/API/V2/LeaveRequestsController.php:883
+#: modules/hrm/includes/API/V2/LeaveRequestsController.php:875
+#: modules/hrm/includes/API/V2/LeaveRequestsController.php:885
 #: modules/hrm/includes/AjaxHandler.php:2365
 #: modules/hrm/includes/AjaxHandler.php:2473
 #: modules/hrm/includes/Employee.php:2559
-#: modules/hrm/includes/functions-leave.php:2196
+#: modules/hrm/includes/functions-leave.php:2217
 #: modules/hrm/assets/dist-react/170.js:1
 #: modules/hrm/assets/dist-react/573.js:12
 #: modules/hrm/assets/dist-react/575.js:5
@@ -29109,9 +29143,9 @@ msgstr ""
 
 #: modules/hrm/assets/js/requests.js:174
 #: modules/hrm/assets/js/requests.js:183
-#: modules/hrm/includes/API/V2/LeaveRequestsController.php:869
+#: modules/hrm/includes/API/V2/LeaveRequestsController.php:871
 #: modules/hrm/includes/AjaxHandler.php:2472
-#: modules/hrm/includes/functions-leave.php:2195
+#: modules/hrm/includes/functions-leave.php:2216
 #: modules/hrm/assets/dist-react/573.js:12
 #: modules/hrm/assets/dist-react/575.js:5
 #: modules/hrm/assets/dist-react/813.js:1
@@ -29121,9 +29155,9 @@ msgstr ""
 
 #: modules/hrm/assets/js/requests.js:175
 #: modules/hrm/assets/js/requests.js:184
-#: modules/hrm/includes/API/V2/LeaveRequestsController.php:871
+#: modules/hrm/includes/API/V2/LeaveRequestsController.php:873
 #: modules/hrm/includes/AjaxHandler.php:2474
-#: modules/hrm/includes/functions-leave.php:2197
+#: modules/hrm/includes/functions-leave.php:2218
 #: modules/hrm/assets/dist-react/573.js:12
 #: modules/hrm/assets/dist-react/575.js:5
 #: modules/hrm/assets/dist-react/813.js:1
@@ -29322,17 +29356,17 @@ msgid "Location name."
 msgstr ""
 
 #: modules/hrm/includes/API/V2/CompanyLocationsController.php:166
-#: modules/hrm/includes/API/V2/EmployeesController.php:1783
+#: modules/hrm/includes/API/V2/EmployeesController.php:1796
 msgid "Address line 1."
 msgstr ""
 
 #: modules/hrm/includes/API/V2/CompanyLocationsController.php:167
-#: modules/hrm/includes/API/V2/EmployeesController.php:1784
+#: modules/hrm/includes/API/V2/EmployeesController.php:1797
 msgid "Address line 2."
 msgstr ""
 
 #: modules/hrm/includes/API/V2/CompanyLocationsController.php:168
-#: modules/hrm/includes/API/V2/EmployeesController.php:1785
+#: modules/hrm/includes/API/V2/EmployeesController.php:1798
 msgid "City."
 msgstr ""
 
@@ -29412,14 +29446,14 @@ msgstr ""
 
 #: modules/hrm/includes/API/V2/DepartmentsController.php:603
 #: modules/hrm/includes/API/V2/DesignationsController.php:446
-#: modules/hrm/includes/API/V2/EmployeesController.php:2178
+#: modules/hrm/includes/API/V2/EmployeesController.php:2257
 #: modules/hrm/includes/API/V2/HolidaysController.php:866
 msgid "Sort field."
 msgstr ""
 
 #: modules/hrm/includes/API/V2/DepartmentsController.php:611
 #: modules/hrm/includes/API/V2/DesignationsController.php:454
-#: modules/hrm/includes/API/V2/EmployeesController.php:2187
+#: modules/hrm/includes/API/V2/EmployeesController.php:2266
 #: modules/hrm/includes/API/V2/HolidaysController.php:874
 msgid "Sort direction."
 msgstr ""
@@ -29464,11 +29498,11 @@ msgstr ""
 #: modules/hrm/includes/API/V2/EmployeePerformanceController.php:43
 #: modules/hrm/includes/API/V2/EmployeePermissionController.php:44
 #: modules/hrm/includes/API/V2/EmployeeProfileController.php:93
-#: modules/hrm/includes/API/V2/EmployeesController.php:140
-#: modules/hrm/includes/API/V2/EmployeesController.php:179
-#: modules/hrm/includes/API/V2/EmployeesController.php:199
-#: modules/hrm/includes/API/V2/EmployeesController.php:220
-#: modules/hrm/includes/API/V2/EmployeesController.php:242
+#: modules/hrm/includes/API/V2/EmployeesController.php:153
+#: modules/hrm/includes/API/V2/EmployeesController.php:192
+#: modules/hrm/includes/API/V2/EmployeesController.php:212
+#: modules/hrm/includes/API/V2/EmployeesController.php:233
+#: modules/hrm/includes/API/V2/EmployeesController.php:255
 msgid "Unique employee user ID."
 msgstr ""
 
@@ -29560,15 +29594,15 @@ msgstr ""
 #: modules/hrm/includes/API/V2/EmployeePermissionController.php:221
 #: modules/hrm/includes/API/V2/EmployeePermissionController.php:227
 #: modules/hrm/includes/API/V2/EmployeeProfileController.php:158
-#: modules/hrm/includes/API/V2/EmployeesController.php:278
-#: modules/hrm/includes/API/V2/EmployeesController.php:345
-#: modules/hrm/includes/API/V2/EmployeesController.php:804
-#: modules/hrm/includes/API/V2/EmployeesController.php:814
-#: modules/hrm/includes/API/V2/EmployeesController.php:826
-#: modules/hrm/includes/API/V2/EmployeesController.php:899
-#: modules/hrm/includes/API/V2/EmployeesController.php:985
-#: modules/hrm/includes/API/V2/EmployeesController.php:1086
-#: modules/hrm/includes/API/V2/EmployeesController.php:1165
+#: modules/hrm/includes/API/V2/EmployeesController.php:291
+#: modules/hrm/includes/API/V2/EmployeesController.php:358
+#: modules/hrm/includes/API/V2/EmployeesController.php:817
+#: modules/hrm/includes/API/V2/EmployeesController.php:827
+#: modules/hrm/includes/API/V2/EmployeesController.php:839
+#: modules/hrm/includes/API/V2/EmployeesController.php:912
+#: modules/hrm/includes/API/V2/EmployeesController.php:998
+#: modules/hrm/includes/API/V2/EmployeesController.php:1099
+#: modules/hrm/includes/API/V2/EmployeesController.php:1178
 msgid "Invalid employee id."
 msgstr ""
 
@@ -29660,7 +29694,7 @@ msgid "No leave year found for this leave policy."
 msgstr ""
 
 #: modules/hrm/includes/API/V2/EmployeeLeaveController.php:241
-#: modules/hrm/includes/functions-leave.php:1855
+#: modules/hrm/includes/functions-leave.php:1876
 msgid "Error: You can not modify past leave year requests."
 msgstr ""
 
@@ -29668,7 +29702,7 @@ msgstr ""
 #: modules/hrm/includes/API/V2/EmployeeLeaveController.php:252
 #: modules/hrm/includes/AjaxHandler.php:2000
 #: modules/hrm/includes/functions-leave.php:1257
-#: modules/hrm/includes/functions-leave.php:1989
+#: modules/hrm/includes/functions-leave.php:2010
 msgid "Invalid leave duration. Please apply between %1$s and %2$s."
 msgstr ""
 
@@ -29740,7 +29774,7 @@ msgid "Sorry! You do not have any leave left under this leave policy"
 msgstr ""
 
 #: modules/hrm/includes/API/V2/EmployeeLeaveController.php:923
-#: modules/hrm/includes/API/V2/LeaveRequestsController.php:597
+#: modules/hrm/includes/API/V2/LeaveRequestsController.php:599
 msgid "Pending (awaiting HR)"
 msgstr ""
 
@@ -30014,14 +30048,14 @@ msgid "Relation is required."
 msgstr ""
 
 #: modules/hrm/includes/API/V2/EmployeeProfileController.php:437
-#: modules/hrm/includes/API/V2/EmployeesController.php:1418
+#: modules/hrm/includes/API/V2/EmployeesController.php:1431
 #: modules/hrm/assets/dist-react/573.js:2
 #: modules/hrm/assets/dist-react/785.js:2
 msgid "Enter a valid date of birth."
 msgstr ""
 
 #: modules/hrm/includes/API/V2/EmployeeProfileController.php:440
-#: modules/hrm/includes/API/V2/EmployeesController.php:1439
+#: modules/hrm/includes/API/V2/EmployeesController.php:1452
 #: modules/hrm/assets/dist-react/99.js:1
 #: modules/hrm/assets/dist-react/573.js:2
 #: modules/hrm/assets/dist-react/785.js:2
@@ -30049,78 +30083,78 @@ msgstr ""
 msgid "Array of employee rows to create."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:163
+#: modules/hrm/includes/API/V2/EmployeesController.php:176
 msgid "Permanently delete instead of moving to trash."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:283
-#: modules/hrm/includes/API/V2/EmployeesController.php:350
-#: modules/hrm/includes/API/V2/EmployeesController.php:990
-#: modules/hrm/includes/API/V2/EmployeesController.php:1091
+#: modules/hrm/includes/API/V2/EmployeesController.php:296
+#: modules/hrm/includes/API/V2/EmployeesController.php:363
+#: modules/hrm/includes/API/V2/EmployeesController.php:1003
+#: modules/hrm/includes/API/V2/EmployeesController.php:1104
 msgid "You cannot change this account."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:288
+#: modules/hrm/includes/API/V2/EmployeesController.php:301
 msgid "No photo provided."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:311
-#: modules/hrm/includes/API/V2/EmployeesController.php:388
+#: modules/hrm/includes/API/V2/EmployeesController.php:324
+#: modules/hrm/includes/API/V2/EmployeesController.php:401
 msgid "The profile photo must be an image attachment."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:399
+#: modules/hrm/includes/API/V2/EmployeesController.php:412
 msgid "You are not allowed to use this attachment as a profile photo."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:500
+#: modules/hrm/includes/API/V2/EmployeesController.php:513
 msgid "Search across name and email."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:506
+#: modules/hrm/includes/API/V2/EmployeesController.php:519
 msgid "Filter counts by department ID."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:512
+#: modules/hrm/includes/API/V2/EmployeesController.php:525
 msgid "Filter counts by designation ID."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:518
+#: modules/hrm/includes/API/V2/EmployeesController.php:531
 msgid "Filter counts by location ID."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:524
+#: modules/hrm/includes/API/V2/EmployeesController.php:537
 msgid "Filter by employment type slug."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:709
+#: modules/hrm/includes/API/V2/EmployeesController.php:722
 msgid "No employee rows were supplied."
 msgstr ""
 
 #. translators: %d: maximum number of rows
-#: modules/hrm/includes/API/V2/EmployeesController.php:728
+#: modules/hrm/includes/API/V2/EmployeesController.php:741
 msgid "Too many rows. Import at most %d employees at a time."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:745
+#: modules/hrm/includes/API/V2/EmployeesController.php:758
 msgid "Malformed row."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:755
+#: modules/hrm/includes/API/V2/EmployeesController.php:768
 msgid "first_name, last_name and email are required."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:942
+#: modules/hrm/includes/API/V2/EmployeesController.php:955
 msgid "You cannot change your own login email. Ask HR to change it."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:943
+#: modules/hrm/includes/API/V2/EmployeesController.php:956
 msgid "You are not allowed to change the email address of this user."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:995
-#: modules/hrm/includes/API/V2/EmployeesController.php:1040
-#: modules/hrm/includes/API/V2/EmployeesController.php:1044
+#: modules/hrm/includes/API/V2/EmployeesController.php:1008
+#: modules/hrm/includes/API/V2/EmployeesController.php:1053
+#: modules/hrm/includes/API/V2/EmployeesController.php:1057
 #: modules/hrm/includes/AjaxHandler.php:887
 #: modules/hrm/includes/AjaxHandler.php:916
 #: modules/hrm/includes/AjaxHandler.php:958
@@ -30133,350 +30167,350 @@ msgstr ""
 msgid "No employee found"
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1006
+#: modules/hrm/includes/API/V2/EmployeesController.php:1019
 msgid "This user does not have the employee role and cannot be deleted from here."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1113
+#: modules/hrm/includes/API/V2/EmployeesController.php:1126
 msgid "Enter a valid termination date."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1119
+#: modules/hrm/includes/API/V2/EmployeesController.php:1132
 msgid "Termination date cannot be earlier than the date of hire."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1186
+#: modules/hrm/includes/API/V2/EmployeesController.php:1199
 msgid "Reactivated"
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1213
+#: modules/hrm/includes/API/V2/EmployeesController.php:1226
 msgid "Termination date (Y-m-d)."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1219
+#: modules/hrm/includes/API/V2/EmployeesController.php:1232
 msgid "Termination type."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1227
+#: modules/hrm/includes/API/V2/EmployeesController.php:1240
 msgid "Termination reason."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1235
+#: modules/hrm/includes/API/V2/EmployeesController.php:1248
 msgid "Eligible for rehire."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1307
+#: modules/hrm/includes/API/V2/EmployeesController.php:1320
 msgid "Enter a valid first name. Use letters only, no digits or symbols."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1308
+#: modules/hrm/includes/API/V2/EmployeesController.php:1321
 msgid "Enter a valid middle name. Use letters only, no digits or symbols."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1309
+#: modules/hrm/includes/API/V2/EmployeesController.php:1322
 msgid "Enter a valid last name. Use letters only, no digits or symbols."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1310
+#: modules/hrm/includes/API/V2/EmployeesController.php:1323
 msgid "Enter a valid father's name. Use letters only, no digits or symbols."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1311
+#: modules/hrm/includes/API/V2/EmployeesController.php:1324
 msgid "Enter a valid mother's name. Use letters only, no digits or symbols."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1312
+#: modules/hrm/includes/API/V2/EmployeesController.php:1325
 msgid "Enter a valid spouse's name. Use letters only, no digits or symbols."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1316
+#: modules/hrm/includes/API/V2/EmployeesController.php:1329
 msgid "First name is required."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1319
+#: modules/hrm/includes/API/V2/EmployeesController.php:1332
 msgid "Last name is required."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1329
+#: modules/hrm/includes/API/V2/EmployeesController.php:1342
 #: modules/hrm/assets/dist-react/99.js:1
 msgid "Employee ID can contain only letters, numbers and hyphens."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1335
+#: modules/hrm/includes/API/V2/EmployeesController.php:1348
 msgid "Another employee already uses this employee ID."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1341
+#: modules/hrm/includes/API/V2/EmployeesController.php:1354
 #: modules/hrm/assets/dist-react/99.js:1
 msgid "Enter a valid email address."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1347
+#: modules/hrm/includes/API/V2/EmployeesController.php:1360
 msgid "Another user already uses this email address."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1352
+#: modules/hrm/includes/API/V2/EmployeesController.php:1365
 msgid "Enter a valid other email address."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1356
+#: modules/hrm/includes/API/V2/EmployeesController.php:1369
 msgid "Enter a valid work phone number."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1357
+#: modules/hrm/includes/API/V2/EmployeesController.php:1370
 msgid "Enter a valid mobile number."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1358
+#: modules/hrm/includes/API/V2/EmployeesController.php:1371
 msgid "Enter a valid phone number."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1367
+#: modules/hrm/includes/API/V2/EmployeesController.php:1380
 msgid "Select a valid employee type."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1368
+#: modules/hrm/includes/API/V2/EmployeesController.php:1381
 msgid "Select a valid employee status."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1369
+#: modules/hrm/includes/API/V2/EmployeesController.php:1382
 msgid "Select a valid source of hire."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1370
+#: modules/hrm/includes/API/V2/EmployeesController.php:1383
 msgid "Select a valid pay type."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1371
+#: modules/hrm/includes/API/V2/EmployeesController.php:1384
 msgid "Select a valid gender."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1372
+#: modules/hrm/includes/API/V2/EmployeesController.php:1385
 msgid "Select a valid marital status."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1382
+#: modules/hrm/includes/API/V2/EmployeesController.php:1395
 msgid "Select a valid department."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1385
+#: modules/hrm/includes/API/V2/EmployeesController.php:1398
 msgid "Select a valid job title."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1388
+#: modules/hrm/includes/API/V2/EmployeesController.php:1401
 msgid "Select a valid location."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1398
+#: modules/hrm/includes/API/V2/EmployeesController.php:1411
 msgid "Reports To must be another employee."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1403
+#: modules/hrm/includes/API/V2/EmployeesController.php:1416
 msgid "Enter a valid pay rate."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1406
+#: modules/hrm/includes/API/V2/EmployeesController.php:1419
 #: modules/hrm/assets/dist-react/99.js:1
 msgid "Enter a valid website URL."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1409
+#: modules/hrm/includes/API/V2/EmployeesController.php:1422
 #: modules/hrm/assets/dist-react/99.js:1
 msgid "Remove the special characters from the city name."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1412
+#: modules/hrm/includes/API/V2/EmployeesController.php:1425
 msgid "Enter a valid post code or zip code."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1416
+#: modules/hrm/includes/API/V2/EmployeesController.php:1429
 msgid "Enter a valid date of hire."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1417
+#: modules/hrm/includes/API/V2/EmployeesController.php:1430
 msgid "Enter a valid employee end date."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1442
+#: modules/hrm/includes/API/V2/EmployeesController.php:1455
 #: modules/hrm/assets/dist-react/99.js:1
 msgid "Date of birth must be earlier than the date of hire."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1446
+#: modules/hrm/includes/API/V2/EmployeesController.php:1459
 #: modules/hrm/assets/dist-react/99.js:1
 msgid "Employee end date cannot be earlier than the date of hire."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1491
+#: modules/hrm/includes/API/V2/EmployeesController.php:1504
 msgid "The employee could not be saved."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1737
+#: modules/hrm/includes/API/V2/EmployeesController.php:1750
 msgid "Employee first name."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1738
+#: modules/hrm/includes/API/V2/EmployeesController.php:1751
 msgid "Employee middle name."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1739
+#: modules/hrm/includes/API/V2/EmployeesController.php:1752
 msgid "Employee last name."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1740
+#: modules/hrm/includes/API/V2/EmployeesController.php:1753
 msgid "Employee ID."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1742
+#: modules/hrm/includes/API/V2/EmployeesController.php:1755
 msgid "Employee email address."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1749
+#: modules/hrm/includes/API/V2/EmployeesController.php:1762
 msgid "Employment type."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1750
+#: modules/hrm/includes/API/V2/EmployeesController.php:1763
 msgid "Employment status."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1751
+#: modules/hrm/includes/API/V2/EmployeesController.php:1764
 msgid "Date of hire (Y-m-d)."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1752
+#: modules/hrm/includes/API/V2/EmployeesController.php:1765
 msgid "Employment end date (Y-m-d)."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1753
+#: modules/hrm/includes/API/V2/EmployeesController.php:1766
 msgid "Date of birth (Y-m-d)."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1754
+#: modules/hrm/includes/API/V2/EmployeesController.php:1767
 msgid "Department ID."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1755
+#: modules/hrm/includes/API/V2/EmployeesController.php:1768
 msgid "Designation ID."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1756
+#: modules/hrm/includes/API/V2/EmployeesController.php:1769
 msgid "Location ID."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1757
+#: modules/hrm/includes/API/V2/EmployeesController.php:1770
 msgid "Reporting manager user ID."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1758
+#: modules/hrm/includes/API/V2/EmployeesController.php:1771
 msgid "Source of hire."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1759
+#: modules/hrm/includes/API/V2/EmployeesController.php:1772
 msgid "Pay rate."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1760
+#: modules/hrm/includes/API/V2/EmployeesController.php:1773
 msgid "Pay type."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1761
+#: modules/hrm/includes/API/V2/EmployeesController.php:1774
 msgid "Work phone."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1762
+#: modules/hrm/includes/API/V2/EmployeesController.php:1775
 msgid "Other email."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1763
+#: modules/hrm/includes/API/V2/EmployeesController.php:1776
 msgid "Phone."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1764
+#: modules/hrm/includes/API/V2/EmployeesController.php:1777
 msgid "Mobile."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1765
+#: modules/hrm/includes/API/V2/EmployeesController.php:1778
 msgid "Blood group."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1766
+#: modules/hrm/includes/API/V2/EmployeesController.php:1779
 msgid "Gender."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1767
+#: modules/hrm/includes/API/V2/EmployeesController.php:1780
 msgid "Marital status."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1768
+#: modules/hrm/includes/API/V2/EmployeesController.php:1781
 msgid "Nationality."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1769
+#: modules/hrm/includes/API/V2/EmployeesController.php:1782
 msgid "Driving license."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1770
+#: modules/hrm/includes/API/V2/EmployeesController.php:1783
 msgid "Hobbies."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1772
+#: modules/hrm/includes/API/V2/EmployeesController.php:1785
 msgid "Website URL."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1779
+#: modules/hrm/includes/API/V2/EmployeesController.php:1792
 msgid "Biography."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1786
+#: modules/hrm/includes/API/V2/EmployeesController.php:1799
 msgid "Country."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1787
+#: modules/hrm/includes/API/V2/EmployeesController.php:1800
 msgid "State / province."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1788
+#: modules/hrm/includes/API/V2/EmployeesController.php:1801
 msgid "Postal / ZIP code."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1789
+#: modules/hrm/includes/API/V2/EmployeesController.php:1802
 msgid "Father's name."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1790
+#: modules/hrm/includes/API/V2/EmployeesController.php:1803
 msgid "Mother's name."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1791
+#: modules/hrm/includes/API/V2/EmployeesController.php:1804
 msgid "Spouse's name."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1792
+#: modules/hrm/includes/API/V2/EmployeesController.php:1805
 msgid "Profile photo attachment ID."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1794
+#: modules/hrm/includes/API/V2/EmployeesController.php:1807
 msgid "Send the new employee a welcome email."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:1799
+#: modules/hrm/includes/API/V2/EmployeesController.php:1812
 #: modules/hrm/assets/dist-react/99.js:1
 msgid "Include login details in the welcome email."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:2148
+#: modules/hrm/includes/API/V2/EmployeesController.php:2227
 msgid "Employee status filter."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:2157
+#: modules/hrm/includes/API/V2/EmployeesController.php:2236
 msgid "Filter by department ID."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:2164
+#: modules/hrm/includes/API/V2/EmployeesController.php:2243
 msgid "Filter by designation ID."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/EmployeesController.php:2171
+#: modules/hrm/includes/API/V2/EmployeesController.php:2250
 msgid "Filter by location ID."
 msgstr ""
 
@@ -30757,7 +30791,7 @@ msgstr ""
 #: modules/hrm/includes/API/V2/LeavePoliciesController.php:193
 #: modules/hrm/includes/API/V2/LeavePoliciesController.php:240
 #: modules/hrm/includes/API/V2/LeavePoliciesController.php:292
-#: modules/hrm/includes/functions-leave.php:3255
+#: modules/hrm/includes/functions-leave.php:3276
 msgid "No valid leave policy found"
 msgstr ""
 
@@ -30886,21 +30920,21 @@ msgstr ""
 
 #: modules/hrm/includes/API/V2/LeaveRequestsController.php:398
 #: modules/hrm/includes/FormHandler.php:354
-#: modules/hrm/includes/functions-leave.php:3879
+#: modules/hrm/includes/functions-leave.php:3900
 msgid "Approved from bulk action"
 msgstr ""
 
 #: modules/hrm/includes/API/V2/LeaveRequestsController.php:399
 #: modules/hrm/includes/FormHandler.php:359
-#: modules/hrm/includes/functions-leave.php:3880
+#: modules/hrm/includes/functions-leave.php:3901
 msgid "Rejected from bulk action"
 msgstr ""
 
-#: modules/hrm/includes/API/V2/LeaveRequestsController.php:894
+#: modules/hrm/includes/API/V2/LeaveRequestsController.php:896
 msgid "Unique leave request ID."
 msgstr ""
 
-#: modules/hrm/includes/API/V2/LeaveRequestsController.php:908
+#: modules/hrm/includes/API/V2/LeaveRequestsController.php:910
 msgid "Optional moderator comment shown to the employee."
 msgstr ""
 
@@ -30922,7 +30956,7 @@ msgid "No valid leave type found!"
 msgstr ""
 
 #: modules/hrm/includes/API/V2/LeaveTypesController.php:224
-#: modules/hrm/includes/functions-leave.php:3193
+#: modules/hrm/includes/functions-leave.php:3214
 msgid "Leave Type doesn't exists."
 msgstr ""
 
@@ -31196,6 +31230,14 @@ msgstr ""
 msgid "No Team"
 msgstr ""
 
+#: modules/hrm/includes/API/V2/ReportsController.php:343
+#: modules/hrm/views/reporting/gender-profile.php:87
+#: modules/hrm/views/reporting/gender-profile.php:137
+#: modules/hrm/assets/dist-react/813.js:1
+#: modules/hrm/assets/dist-react/958.js:1
+msgid "Unspecified"
+msgstr ""
+
 #: modules/hrm/includes/API/V2/RestController.php:48
 msgid "Maximum number of items per page."
 msgstr ""
@@ -31223,7 +31265,7 @@ msgstr ""
 #: modules/hrm/includes/Admin/AdminMenu.php:121
 #: modules/hrm/includes/functions-reporting.php:10
 #: modules/hrm/views/reporting/age-profile.php:2
-#: modules/hrm/assets/dist-react/490.js:1
+#: modules/hrm/assets/dist-react/958.js:1
 #: modules/hrm/assets/dist-react/employees.js:2
 #: modules/hrm/assets/dist-react/employees.js:3
 msgid "Age Profile"
@@ -31232,8 +31274,8 @@ msgstr ""
 #: modules/hrm/includes/Admin/AdminMenu.php:129
 #: modules/hrm/includes/functions-reporting.php:22
 #: modules/hrm/views/reporting/salary-history.php:13
-#: modules/hrm/assets/dist-react/490.js:1
-#: modules/hrm/assets/dist-react/490.js:2
+#: modules/hrm/assets/dist-react/958.js:1
+#: modules/hrm/assets/dist-react/958.js:2
 #: modules/hrm/assets/dist-react/employees.js:2
 #: modules/hrm/assets/dist-react/employees.js:3
 msgid "Salary History"
@@ -31242,7 +31284,7 @@ msgstr ""
 #: modules/hrm/includes/Admin/AdminMenu.php:137
 #: modules/hrm/includes/functions-reporting.php:14
 #: modules/hrm/views/reporting/gender-profile.php:2
-#: modules/hrm/assets/dist-react/490.js:1
+#: modules/hrm/assets/dist-react/958.js:1
 #: modules/hrm/assets/dist-react/employees.js:2
 #: modules/hrm/assets/dist-react/employees.js:3
 msgid "Gender Profile"
@@ -31251,8 +31293,8 @@ msgstr ""
 #: modules/hrm/includes/Admin/AdminMenu.php:145
 #: modules/hrm/includes/functions-reporting.php:26
 #: modules/hrm/views/reporting/years-of-service.php:2
-#: modules/hrm/assets/dist-react/490.js:1
-#: modules/hrm/assets/dist-react/490.js:2
+#: modules/hrm/assets/dist-react/958.js:1
+#: modules/hrm/assets/dist-react/958.js:2
 #: modules/hrm/assets/dist-react/employees.js:2
 #: modules/hrm/assets/dist-react/employees.js:3
 msgid "Years of Service"
@@ -31260,8 +31302,8 @@ msgstr ""
 
 #: modules/hrm/includes/Admin/AdminMenu.php:153
 #: modules/hrm/includes/functions-reporting.php:18
-#: modules/hrm/assets/dist-react/490.js:1
-#: modules/hrm/assets/dist-react/490.js:2
+#: modules/hrm/assets/dist-react/958.js:1
+#: modules/hrm/assets/dist-react/958.js:2
 #: modules/hrm/assets/dist-react/employees.js:2
 #: modules/hrm/assets/dist-react/employees.js:3
 msgid "Head Count"
@@ -31269,7 +31311,7 @@ msgstr ""
 
 #: modules/hrm/includes/Admin/AdminMenu.php:161
 #: modules/hrm/includes/functions-reporting.php:30
-#: modules/hrm/assets/dist-react/490.js:1
+#: modules/hrm/assets/dist-react/958.js:1
 #: modules/hrm/assets/dist-react/employees.js:2
 #: modules/hrm/assets/dist-react/employees.js:3
 msgid "Leaves"
@@ -31281,6 +31323,7 @@ msgstr ""
 
 #: modules/hrm/includes/Admin/AdminMenu.php:183
 #: modules/hrm/includes/AjaxHandler.php:2480
+#: modules/hrm/includes/MCP/Access.php:72
 #: modules/hrm/includes/Settings.php:57
 #: modules/hrm/includes/Settings.php:114
 #: modules/hrm/includes/functions.php:662
@@ -31338,6 +31381,7 @@ msgid "Employee not found!"
 msgstr ""
 
 #: modules/hrm/includes/Admin/Enqueue.php:257
+#: modules/hrm/includes/MCP/Access.php:114
 msgid "Administrator"
 msgstr ""
 
@@ -31628,6 +31672,7 @@ msgid "Announcement"
 msgstr ""
 
 #: modules/hrm/includes/Announcement.php:172
+#: modules/hrm/includes/MCP/Access.php:77
 #: modules/hrm/includes/functions.php:596
 #: modules/hrm/assets/dist-react/139.js:1
 #: modules/hrm/assets/dist-react/employees.js:2
@@ -32085,6 +32130,7 @@ msgstr ""
 #: modules/hrm/includes/Employee.php:1499
 #: modules/hrm/views/employee/tab-general.php:217
 #: modules/hrm/assets/dist-react/573.js:2
+#: modules/hrm/assets/dist-react/649.js:3
 #: modules/hrm/assets/dist-react/785.js:2
 msgid "Result"
 msgstr ""
@@ -32238,7 +32284,7 @@ msgid "Filter by Employment Type"
 msgstr ""
 
 #: modules/hrm/includes/EmployeeListTable.php:110
-#: modules/hrm/assets/dist-react/490.js:2
+#: modules/hrm/assets/dist-react/958.js:2
 msgid "No employee found."
 msgstr ""
 
@@ -32250,7 +32296,7 @@ msgstr ""
 
 #: modules/hrm/includes/EmployeeListTable.php:187
 #: modules/hrm/views/reporting/headcount.php:152
-#: modules/hrm/assets/dist-react/490.js:2
+#: modules/hrm/assets/dist-react/958.js:2
 msgid "Hire Date"
 msgstr ""
 
@@ -32327,7 +32373,7 @@ msgid "All Policy"
 msgstr ""
 
 #: modules/hrm/includes/EntitlementListTable.php:141
-#: modules/hrm/includes/functions-leave.php:2281
+#: modules/hrm/includes/functions-leave.php:2302
 msgid "No entitlement found."
 msgstr ""
 
@@ -32564,7 +32610,6 @@ msgstr ""
 #: modules/hrm/views/leave/new-request.php:41
 #: modules/hrm/views/reporting/years-of-service.php:54
 #: modules/hrm/assets/dist-react/79.js:1
-#: modules/hrm/assets/dist-react/490.js:2
 #: modules/hrm/assets/dist-react/573.js:2
 #: modules/hrm/assets/dist-react/575.js:5
 #: modules/hrm/assets/dist-react/704.js:2
@@ -32572,6 +32617,7 @@ msgstr ""
 #: modules/hrm/assets/dist-react/785.js:2
 #: modules/hrm/assets/dist-react/910.js:5
 #: modules/hrm/assets/dist-react/911.js:1
+#: modules/hrm/assets/dist-react/958.js:2
 msgid "Year"
 msgstr ""
 
@@ -32605,7 +32651,6 @@ msgstr ""
 #: modules/hrm/views/leave/new-policy.php:223
 #: modules/hrm/views/reporting/headcount.php:155
 #: modules/hrm/assets/dist-react/99.js:1
-#: modules/hrm/assets/dist-react/490.js:2
 #: modules/hrm/assets/dist-react/573.js:4
 #: modules/hrm/assets/dist-react/575.js:2
 #: modules/hrm/assets/dist-react/633.js:3
@@ -32613,6 +32658,7 @@ msgstr ""
 #: modules/hrm/assets/dist-react/785.js:4
 #: modules/hrm/assets/dist-react/813.js:4
 #: modules/hrm/assets/dist-react/910.js:2
+#: modules/hrm/assets/dist-react/958.js:2
 #: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Location"
 msgstr ""
@@ -32624,7 +32670,6 @@ msgstr ""
 #: modules/hrm/views/leave/new-policy.php:240
 #: modules/hrm/views/reporting/gender-profile.php:49
 #: modules/hrm/assets/dist-react/99.js:1
-#: modules/hrm/assets/dist-react/490.js:1
 #: modules/hrm/assets/dist-react/573.js:4
 #: modules/hrm/assets/dist-react/575.js:2
 #: modules/hrm/assets/dist-react/633.js:3
@@ -32632,6 +32677,7 @@ msgstr ""
 #: modules/hrm/assets/dist-react/785.js:4
 #: modules/hrm/assets/dist-react/813.js:4
 #: modules/hrm/assets/dist-react/910.js:2
+#: modules/hrm/assets/dist-react/958.js:1
 #: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Gender"
 msgstr ""
@@ -32647,6 +32693,7 @@ msgstr ""
 
 #: modules/hrm/includes/LeavePoliciesListTable.php:211
 #: modules/hrm/views/leave/new-policy.php:26
+#: modules/hrm/assets/dist-react/649.js:4
 msgid "Copy"
 msgstr ""
 
@@ -32662,7 +32709,7 @@ msgstr ""
 #: modules/hrm/includes/LeaveRequestsListTable.php:562
 #: modules/hrm/views/employee/tab-leave.php:94
 #: modules/hrm/views/leave/new-policy.php:81
-#: modules/hrm/assets/dist-react/490.js:3
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "Select year"
 msgstr ""
 
@@ -32767,24 +32814,583 @@ msgstr ""
 #: modules/hrm/includes/LeaveRequestsListTable.php:617
 #: modules/hrm/views/requests.php:35
 #: modules/hrm/assets/dist-react/139.js:1
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/503.js:4
 #: modules/hrm/assets/dist-react/575.js:5
 #: modules/hrm/assets/dist-react/910.js:5
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "Date range"
 msgstr ""
 
 #: modules/hrm/includes/LeaveRequestsListTable.php:621
 #: modules/hrm/assets/dist-react/139.js:1
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/503.js:7
 #: modules/hrm/assets/dist-react/575.js:12
 #: modules/hrm/assets/dist-react/910.js:8
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "Filter by date"
 msgstr ""
 
 #: modules/hrm/includes/LeaveRequestsListTable.php:743
 msgid "Clear filter"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Access.php:57
+msgid "Self service"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Access.php:58
+msgid "A person's own profile, leave balance, leave requests and announcements. Never reaches anyone else's records."
+msgstr ""
+
+#: modules/hrm/includes/MCP/Access.php:63
+msgid "Employee directory, profiles, job history, notes, performance and termination."
+msgstr ""
+
+#: modules/hrm/includes/MCP/Access.php:67
+msgid "Organization"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Access.php:68
+msgid "Departments, designations, company locations and the org chart."
+msgstr ""
+
+#: modules/hrm/includes/MCP/Access.php:73
+msgid "Leave requests and approvals, leave types, policies, entitlements, holidays and the leave calendar."
+msgstr ""
+
+#: modules/hrm/includes/MCP/Access.php:78
+msgid "Company announcements and who they are sent to."
+msgstr ""
+
+#: modules/hrm/includes/MCP/Access.php:83
+msgid "HR dashboard and reports: headcount, age and gender profile, salary history, years of service, leave."
+msgstr ""
+
+#: modules/hrm/includes/MCP/AdminController.php:325
+msgid "The MCP server is not enabled on this site."
+msgstr ""
+
+#: modules/hrm/includes/MCP/AdminController.php:335
+msgid "You can only create access tokens for yourself."
+msgstr ""
+
+#: modules/hrm/includes/MCP/AdminController.php:341
+msgid "Give the token a name to recognise it by."
+msgstr ""
+
+#: modules/hrm/includes/MCP/AdminController.php:369
+msgid "That token was not found."
+msgstr ""
+
+#: modules/hrm/includes/MCP/AdminController.php:565
+msgid "Deleted user"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:93
+msgid "Who am I"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:94
+msgid "Get my profile"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:95
+msgid "Get my leave"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:96
+msgid "Get my leave policies"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:99
+msgid "Check my leave dates"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:112
+msgid "Request leave for myself"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:123
+msgid "List my announcements"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:126
+msgid "Get my leave calendar"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:150
+msgid "Search HR"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:151
+msgid "List employees"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:152
+msgid "Count employees"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:153
+msgid "Get employee"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:154
+msgid "Check employee email"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:155
+msgid "Create employee"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:156
+msgid "Update employee"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:157
+#: modules/hrm/assets/dist-react/employees.js:2
+msgid "Terminate employee"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:158
+msgid "Reactivate employee"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:159
+msgid "Delete employee"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:160
+msgid "Restore employee"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:162
+msgid "List job history"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:163
+msgid "Add job history entry"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:164
+msgid "Delete job history entry"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:166
+msgid "List employee notes"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:167
+msgid "Add employee note"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:168
+msgid "Delete employee note"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:170
+msgid "List performance records"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:171
+msgid "Add performance record"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:172
+msgid "Delete performance record"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:174
+msgid "List work experience"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:175
+msgid "List education"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:176
+msgid "List dependents"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:177
+msgid "Get employee permissions"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:192
+msgid "List departments"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:193
+msgid "Get department"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:194
+msgid "Create department"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:195
+msgid "Update department"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:196
+msgid "Delete department"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:198
+msgid "List designations"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:199
+msgid "Get designation"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:200
+msgid "Create designation"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:201
+msgid "Update designation"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:202
+msgid "Delete designation"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:204
+msgid "List company locations"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:205
+msgid "Create company location"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:206
+msgid "Get org chart"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:221
+msgid "List leave requests"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:228
+msgid "Count leave requests"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:229
+#: modules/hrm/assets/dist-react/575.js:5
+#: modules/hrm/assets/dist-react/910.js:5
+msgid "Approve leave request"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:230
+#: modules/hrm/assets/dist-react/575.js:5
+#: modules/hrm/assets/dist-react/910.js:5
+msgid "Reject leave request"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:231
+msgid "Delete leave request"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:233
+msgid "Get employee leave"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:234
+msgid "Get employee leave policies"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:237
+msgid "Check employee leave dates"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:250
+msgid "Create leave request"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:261
+msgid "Get leave calendar"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:263
+msgid "List leave types"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:264
+msgid "Create leave type"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:265
+msgid "Update leave type"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:266
+msgid "Delete leave type"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:268
+msgid "List leave policies"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:269
+msgid "Get leave policy"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:270
+msgid "Get leave policy options"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:271
+msgid "Create leave policy"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:272
+msgid "Update leave policy"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:273
+msgid "Delete leave policy"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:275
+msgid "List leave entitlements"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:276
+msgid "Grant leave entitlement"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:277
+msgid "Delete leave entitlement"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:279
+msgid "List holidays"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:280
+msgid "Create holiday"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:281
+msgid "Update holiday"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:282
+msgid "Delete holiday"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:283
+msgid "List financial years"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:296
+msgid "List announcements"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:297
+msgid "Get announcement"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:298
+msgid "Create announcement"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:299
+msgid "Update announcement"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:300
+msgid "Delete announcement"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:301
+msgid "Restore announcement"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:314
+msgid "Get HR dashboard"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:315
+msgid "Get pending request counts"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:316
+msgid "Headcount report"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:317
+msgid "Age profile report"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:318
+msgid "Gender profile report"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:319
+msgid "Salary history report"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:320
+msgid "Years of service report"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Catalog.php:321
+msgid "Leave report"
+msgstr ""
+
+#: modules/hrm/includes/MCP/OAuth.php:284
+#: modules/hrm/includes/MCP/Transport.php:95
+msgid "The WP ERP HR MCP server is not enabled on this site."
+msgstr ""
+
+#: modules/hrm/includes/MCP/OAuth.php:303
+msgid "This sign-in request is not valid: the app is not registered with this site, or its return address does not match. Try connecting again from the app."
+msgstr ""
+
+#: modules/hrm/includes/MCP/OAuth.php:397
+msgid "AI app"
+msgstr ""
+
+#: modules/hrm/includes/MCP/OAuth.php:752
+#: modules/hrm/includes/MCP/OAuth.php:758
+msgid "Connect an AI app"
+msgstr ""
+
+#. translators: 1: the app's name, 2: the site's name.
+#: modules/hrm/includes/MCP/OAuth.php:769
+msgid "%1$s wants to connect to HR on %2$s."
+msgstr ""
+
+#. translators: 1: the signed-in person's name, 2: where the app will be sent
+#. the result.
+#: modules/hrm/includes/MCP/OAuth.php:779
+msgid "You are signed in as %1$s. The app returns to %2$s."
+msgstr ""
+
+#: modules/hrm/includes/MCP/OAuth.php:788
+msgid "It will act as you: it can see and do only what you can in HR, limited to what your administrator allows AI apps to use."
+msgstr ""
+
+#: modules/hrm/includes/MCP/OAuth.php:793
+#: modules/hrm/assets/dist-react/649.js:4
+msgid "Everything I can access"
+msgstr ""
+
+#: modules/hrm/includes/MCP/OAuth.php:797
+msgid "Read only — it can never change anything"
+msgstr ""
+
+#: modules/hrm/includes/MCP/OAuth.php:801
+msgid "Allow"
+msgstr ""
+
+#: modules/hrm/includes/MCP/OAuth.php:806
+msgid "Your account has not been given access to HR through AI apps. Ask your administrator to turn it on for you."
+msgstr ""
+
+#: modules/hrm/includes/MCP/OAuth.php:809
+msgid "Go back to the app"
+msgstr ""
+
+#: modules/hrm/includes/MCP/RouteTool.php:244
+msgid "This tool is not available on this site."
+msgstr ""
+
+#. translators: %s: the argument name.
+#: modules/hrm/includes/MCP/RouteTool.php:260
+#: modules/hrm/includes/MCP/Server.php:277
+msgid "Missing required argument: %s"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Server.php:76
+msgid "Invalid JSON-RPC version."
+msgstr ""
+
+#. translators: %s: the JSON-RPC method name.
+#: modules/hrm/includes/MCP/Server.php:106
+msgid "Method not found: %s"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Server.php:138
+msgid "Human resources data for this WordPress site, from WP ERP: employees, departments, leave, announcements, reports and, where WP ERP Pro is active, attendance, payroll, recruitment and more. Every call runs as the WordPress user the access token belongs to, limited to what that user may do in the HR screens and to the features the site administrator has opened to them over MCP — so the tool list differs from person to person. Employees are identified by their WordPress user id (`user_id`). Look a record up before changing it, and search before creating so duplicates are not introduced. Dates are YYYY-MM-DD."
+msgstr ""
+
+#: modules/hrm/includes/MCP/Server.php:182
+msgid "Tool arguments must be an object."
+msgstr ""
+
+#. translators: %s: the tool name.
+#: modules/hrm/includes/MCP/Server.php:212
+msgid "Unknown tool: %s"
+msgstr ""
+
+#. translators: 1: argument name, 2: expected JSON Schema type.
+#: modules/hrm/includes/MCP/Server.php:294
+msgid "Argument %1$s must be of type %2$s."
+msgstr ""
+
+#. translators: 1: argument name, 2: comma-separated allowed values.
+#: modules/hrm/includes/MCP/Server.php:310
+msgid "Argument %1$s must be one of: %2$s"
+msgstr ""
+
+#: modules/hrm/includes/MCP/TokenManager.php:76
+msgid "That user does not exist."
+msgstr ""
+
+#: modules/hrm/includes/MCP/TokenManager.php:83
+msgid "That user has not been granted any access over MCP."
+msgstr ""
+
+#: modules/hrm/includes/MCP/TokenManager.php:102
+msgid "The token could not be created."
+msgstr ""
+
+#: modules/hrm/includes/MCP/ToolRegistry.php:133
+msgid "This tool is switched off for this site."
+msgstr ""
+
+#: modules/hrm/includes/MCP/ToolRegistry.php:137
+msgid "This access token is read-only."
+msgstr ""
+
+#: modules/hrm/includes/MCP/ToolRegistry.php:141
+msgid "The administrator has not granted this user access to this feature over MCP."
+msgstr ""
+
+#: modules/hrm/includes/MCP/ToolRegistry.php:144
+msgid "This user does not have the capability this tool needs."
+msgstr ""
+
+#: modules/hrm/includes/MCP/Transport.php:120
+msgid "Could not parse the request body as JSON."
+msgstr ""
+
+#: modules/hrm/includes/MCP/Transport.php:150
+msgid "This server does not offer a server-initiated event stream."
+msgstr ""
+
+#: modules/hrm/includes/MCP/Transport.php:159
+msgid "This server is stateless and has no session to end."
+msgstr ""
+
+#: modules/hrm/includes/MCP/Transport.php:237
+msgid "This origin is not allowed to reach the MCP endpoint."
+msgstr ""
+
+#. translators: 1: the requested version, 2: comma-separated supported
+#. versions.
+#: modules/hrm/includes/MCP/Transport.php:282
+msgid "Unsupported MCP protocol version %1$s. This server supports: %2$s"
+msgstr ""
+
+#: modules/hrm/includes/MCP/Transport.php:337
+msgid "A bearer token is required."
+msgstr ""
+
+#: modules/hrm/includes/MCP/Transport.php:343
+msgid "That access token is not valid."
 msgstr ""
 
 #: modules/hrm/includes/PushNotification/Module.php:151
@@ -32989,8 +33595,8 @@ msgid "Leave Years"
 msgstr ""
 
 #: modules/hrm/includes/Settings.php:75
-#: modules/hrm/includes/functions-leave.php:2219
-#: modules/hrm/includes/functions-leave.php:3110
+#: modules/hrm/includes/functions-leave.php:2240
+#: modules/hrm/includes/functions-leave.php:3131
 #: modules/hrm/assets/dist-react/onboarding.js:15
 msgid "Full Day"
 msgstr ""
@@ -33468,13 +34074,13 @@ msgstr ""
 #: modules/hrm/views/reporting/gender-profile.php:85
 #: modules/hrm/views/reporting/gender-profile.php:135
 #: modules/hrm/assets/dist-react/99.js:1
-#: modules/hrm/assets/dist-react/490.js:1
 #: modules/hrm/assets/dist-react/573.js:2
 #: modules/hrm/assets/dist-react/575.js:1
 #: modules/hrm/assets/dist-react/633.js:1
 #: modules/hrm/assets/dist-react/785.js:2
 #: modules/hrm/assets/dist-react/813.js:1
 #: modules/hrm/assets/dist-react/910.js:1
+#: modules/hrm/assets/dist-react/958.js:1
 msgid "Male"
 msgstr ""
 
@@ -33483,13 +34089,13 @@ msgstr ""
 #: modules/hrm/views/reporting/gender-profile.php:86
 #: modules/hrm/views/reporting/gender-profile.php:136
 #: modules/hrm/assets/dist-react/99.js:1
-#: modules/hrm/assets/dist-react/490.js:1
 #: modules/hrm/assets/dist-react/573.js:2
 #: modules/hrm/assets/dist-react/575.js:1
 #: modules/hrm/assets/dist-react/633.js:1
 #: modules/hrm/assets/dist-react/785.js:2
 #: modules/hrm/assets/dist-react/813.js:1
 #: modules/hrm/assets/dist-react/910.js:1
+#: modules/hrm/assets/dist-react/958.js:1
 msgid "Female"
 msgstr ""
 
@@ -33743,118 +34349,118 @@ msgstr ""
 msgid "Sorry! You do not have any leave left under this leave policy."
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:1798
+#: modules/hrm/includes/functions-leave.php:1819
 msgid "Invalid leave request"
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:1815
+#: modules/hrm/includes/functions-leave.php:1836
 msgid "You cannot approve or reject your own leave request."
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:1824
+#: modules/hrm/includes/functions-leave.php:1845
 msgid "Invalid leave status. Please check your input."
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:1829
+#: modules/hrm/includes/functions-leave.php:1850
 msgid "Please provide a reject reason for given leave request."
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:1834
+#: modules/hrm/includes/functions-leave.php:1855
 msgid "No Entitlement found for given request."
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:1844
+#: modules/hrm/includes/functions-leave.php:1865
 msgid "No current leave year found."
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:1927
+#: modules/hrm/includes/functions-leave.php:1948
 msgid "This leave request has already been updated. Please reload and try again."
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:1938
+#: modules/hrm/includes/functions-leave.php:1959
 msgid "Invalid Request: No previous records found for given request."
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:1996
+#: modules/hrm/includes/functions-leave.php:2017
 msgid "Approved leave request found within given range!"
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:2002
+#: modules/hrm/includes/functions-leave.php:2023
 msgid "No entitlement found for given request. Please check your input."
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:2019
+#: modules/hrm/includes/functions-leave.php:2040
 msgid "Sorry! given request do not have any leave left under this leave policy. If you still want to process this request, please enable Extra Leave feature from settings."
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:2093
+#: modules/hrm/includes/functions-leave.php:2114
 msgid "Invalid leave request status."
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:2147
+#: modules/hrm/includes/functions-leave.php:2168
 msgid "No leave request found with give request id."
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:2220
-#: modules/hrm/includes/functions-leave.php:3111
+#: modules/hrm/includes/functions-leave.php:2241
+#: modules/hrm/includes/functions-leave.php:3132
 msgid "Morning"
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:2221
-#: modules/hrm/includes/functions-leave.php:3112
+#: modules/hrm/includes/functions-leave.php:2242
+#: modules/hrm/includes/functions-leave.php:3133
 msgid "Afternoon"
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:2269
+#: modules/hrm/includes/functions-leave.php:2290
 msgid "No leave year found with given date."
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:2695
+#: modules/hrm/includes/functions-leave.php:2716
 msgid "Invalid entitlement data."
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:3034
+#: modules/hrm/includes/functions-leave.php:3055
 msgid "Title can not be empty"
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:3038
+#: modules/hrm/includes/functions-leave.php:3059
 msgid "Title can not be more than 200 characters"
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:3042
+#: modules/hrm/includes/functions-leave.php:3063
 msgid "Start OR End date can not be empty"
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:3046
+#: modules/hrm/includes/functions-leave.php:3067
 msgid "Title, Start & End must be"
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:3050
+#: modules/hrm/includes/functions-leave.php:3071
 msgid "Start date should be valid format. Ex YYYY-MM-DD"
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:3057
+#: modules/hrm/includes/functions-leave.php:3078
 msgid "End date should be valid format. Ex YYYY-MM-DD"
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:3067
+#: modules/hrm/includes/functions-leave.php:3088
 msgid "Holiday entry already exists"
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:3187
-#: modules/hrm/includes/functions-leave.php:3207
+#: modules/hrm/includes/functions-leave.php:3208
+#: modules/hrm/includes/functions-leave.php:3228
 msgid "Name already exists"
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:3226
+#: modules/hrm/includes/functions-leave.php:3247
 msgid "This leave type cannot be deleted as it is associated with a leave policy"
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:3233
+#: modules/hrm/includes/functions-leave.php:3254
 msgid "No leave type found with the given id."
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:3503
+#: modules/hrm/includes/functions-leave.php:3524
 msgid "Invalid post ID."
 msgstr ""
 
@@ -34067,10 +34673,11 @@ msgstr ""
 #: modules/hrm/views/js-templates/new-employee.php:84
 #: modules/hrm/views/reporting/salary-history.php:22
 #: modules/hrm/assets/dist-react/99.js:1
-#: modules/hrm/assets/dist-react/490.js:2
 #: modules/hrm/assets/dist-react/573.js:4
 #: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/785.js:4
+#: modules/hrm/assets/dist-react/958.js:1
+#: modules/hrm/assets/dist-react/958.js:2
 #: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Employee ID"
 msgstr ""
@@ -34153,7 +34760,9 @@ msgstr ""
 #: modules/hrm/views/js-templates/new-employee.php:293
 #: modules/hrm/assets/dist-react/99.js:1
 #: modules/hrm/assets/dist-react/573.js:4
+#: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/785.js:4
+#: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Work Phone"
 msgstr ""
 
@@ -34186,7 +34795,10 @@ msgstr ""
 #: modules/hrm/views/js-templates/new-employee.php:316
 #: modules/hrm/assets/dist-react/99.js:1
 #: modules/hrm/assets/dist-react/573.js:4
+#: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/785.js:4
+#: modules/hrm/assets/dist-react/958.js:1
+#: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Blood Group"
 msgstr ""
 
@@ -34218,7 +34830,9 @@ msgstr ""
 #: modules/hrm/views/js-templates/new-employee.php:407
 #: modules/hrm/assets/dist-react/99.js:1
 #: modules/hrm/assets/dist-react/573.js:4
+#: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/785.js:4
+#: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Nationality"
 msgstr ""
 
@@ -34246,7 +34860,9 @@ msgstr ""
 #: modules/hrm/views/js-templates/new-employee.php:456
 #: modules/hrm/assets/dist-react/99.js:1
 #: modules/hrm/assets/dist-react/573.js:4
+#: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/785.js:4
+#: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Hobbies"
 msgstr ""
 
@@ -34271,11 +34887,11 @@ msgstr ""
 #: modules/hrm/views/js-templates/work-experience.php:15
 #: modules/hrm/views/reporting/headcount.php:153
 #: modules/hrm/assets/dist-react/99.js:1
-#: modules/hrm/assets/dist-react/490.js:2
 #: modules/hrm/assets/dist-react/573.js:2
 #: modules/hrm/assets/dist-react/573.js:4
 #: modules/hrm/assets/dist-react/785.js:2
 #: modules/hrm/assets/dist-react/785.js:4
+#: modules/hrm/assets/dist-react/958.js:2
 msgid "Job Title"
 msgstr ""
 
@@ -34459,10 +35075,10 @@ msgstr ""
 #: modules/hrm/views/js-templates/new-employee.php:267
 #: modules/hrm/views/reporting/salary-history.php:20
 #: modules/hrm/assets/dist-react/99.js:1
-#: modules/hrm/assets/dist-react/490.js:2
 #: modules/hrm/assets/dist-react/573.js:4
 #: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/785.js:4
+#: modules/hrm/assets/dist-react/958.js:2
 #: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Pay Rate"
 msgstr ""
@@ -34472,10 +35088,10 @@ msgstr ""
 #: modules/hrm/views/js-templates/compensation.php:26
 #: modules/hrm/views/js-templates/new-employee.php:278
 #: modules/hrm/assets/dist-react/99.js:1
-#: modules/hrm/assets/dist-react/490.js:2
 #: modules/hrm/assets/dist-react/573.js:4
 #: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/785.js:4
+#: modules/hrm/assets/dist-react/958.js:2
 #: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Pay Type"
 msgstr ""
@@ -35041,42 +35657,54 @@ msgstr ""
 #: modules/hrm/views/js-templates/new-employee.php:338
 #: modules/hrm/assets/dist-react/99.js:1
 #: modules/hrm/assets/dist-react/573.js:4
+#: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/785.js:4
+#: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Spouse's name"
 msgstr ""
 
 #: modules/hrm/views/js-templates/new-employee.php:347
 #: modules/hrm/assets/dist-react/99.js:1
 #: modules/hrm/assets/dist-react/573.js:4
+#: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/785.js:4
+#: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Father's name"
 msgstr ""
 
 #: modules/hrm/views/js-templates/new-employee.php:356
 #: modules/hrm/assets/dist-react/99.js:1
 #: modules/hrm/assets/dist-react/573.js:4
+#: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/785.js:4
+#: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Mother's name"
 msgstr ""
 
 #: modules/hrm/views/js-templates/new-employee.php:385
 #: modules/hrm/assets/dist-react/99.js:1
 #: modules/hrm/assets/dist-react/573.js:4
+#: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/785.js:4
+#: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Other Email"
 msgstr ""
 
 #: modules/hrm/views/js-templates/new-employee.php:446
 #: modules/hrm/assets/dist-react/99.js:1
 #: modules/hrm/assets/dist-react/573.js:4
+#: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/785.js:4
+#: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Driving License"
 msgstr ""
 
 #: modules/hrm/views/js-templates/new-employee.php:546
 #: modules/hrm/assets/dist-react/99.js:1
 #: modules/hrm/assets/dist-react/573.js:4
+#: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/785.js:4
+#: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Biography"
 msgstr ""
 
@@ -35246,9 +35874,9 @@ msgstr ""
 
 #: modules/hrm/views/leave/new-policy.php:216
 #: modules/hrm/assets/dist-react/170.js:1
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/575.js:5
 #: modules/hrm/assets/dist-react/910.js:5
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "All Designations"
 msgstr ""
 
@@ -35385,21 +36013,14 @@ msgid "<i class=\"fa fa-bar-chart\"></i> Employee Gender Count"
 msgstr ""
 
 #: modules/hrm/views/reporting/gender-profile.php:51
-#: modules/hrm/assets/dist-react/490.js:1
 #: modules/hrm/assets/dist-react/573.js:2
 #: modules/hrm/assets/dist-react/785.js:2
+#: modules/hrm/assets/dist-react/958.js:1
 msgid "Percentage"
 msgstr ""
 
 #: modules/hrm/views/reporting/gender-profile.php:74
 msgid "<i class=\"fa fa-bar-chart\"></i> Employee Gender Ratio By Department"
-msgstr ""
-
-#: modules/hrm/views/reporting/gender-profile.php:87
-#: modules/hrm/views/reporting/gender-profile.php:137
-#: modules/hrm/assets/dist-react/490.js:1
-#: modules/hrm/assets/dist-react/813.js:1
-msgid "Unspecified"
 msgstr ""
 
 #: modules/hrm/views/reporting/gender-profile.php:144
@@ -35411,19 +36032,19 @@ msgid "Category :"
 msgstr ""
 
 #: modules/hrm/views/reporting/headcount.php:2
-#: modules/hrm/assets/dist-react/490.js:1
 #: modules/hrm/assets/dist-react/813.js:1
+#: modules/hrm/assets/dist-react/958.js:1
 msgid "Headcount"
 msgstr ""
 
 #: modules/hrm/views/reporting/headcount.php:96
 #: modules/hrm/views/reporting/headcount.php:210
-#: modules/hrm/assets/dist-react/490.js:2
+#: modules/hrm/assets/dist-react/958.js:2
 msgid "Headcount by Month"
 msgstr ""
 
 #: modules/hrm/views/reporting/headcount.php:128
-#: modules/hrm/assets/dist-react/490.js:1
+#: modules/hrm/assets/dist-react/958.js:1
 msgid "Total Employees"
 msgstr ""
 
@@ -35445,7 +36066,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: modules/hrm/views/reporting/leave.php:3
-#: modules/hrm/assets/dist-react/490.js:3
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "Leave Report"
 msgstr ""
 
@@ -35465,7 +36086,6 @@ msgstr ""
 #: modules/hrm/assets/dist-react/79.js:3
 #: modules/hrm/assets/dist-react/139.js:2
 #: modules/hrm/assets/dist-react/406.js:2
-#: modules/hrm/assets/dist-react/490.js:4
 #: modules/hrm/assets/dist-react/503.js:8
 #: modules/hrm/assets/dist-react/573.js:16
 #: modules/hrm/assets/dist-react/575.js:13
@@ -35477,6 +36097,7 @@ msgstr ""
 #: modules/hrm/assets/dist-react/910.js:9
 #: modules/hrm/assets/dist-react/911.js:2
 #: modules/hrm/assets/dist-react/950.js:2
+#: modules/hrm/assets/dist-react/958.js:4
 msgid "Previous page"
 msgstr ""
 
@@ -35492,7 +36113,6 @@ msgstr ""
 #: modules/hrm/assets/dist-react/79.js:3
 #: modules/hrm/assets/dist-react/139.js:2
 #: modules/hrm/assets/dist-react/406.js:2
-#: modules/hrm/assets/dist-react/490.js:4
 #: modules/hrm/assets/dist-react/503.js:8
 #: modules/hrm/assets/dist-react/573.js:16
 #: modules/hrm/assets/dist-react/575.js:13
@@ -35504,6 +36124,7 @@ msgstr ""
 #: modules/hrm/assets/dist-react/910.js:9
 #: modules/hrm/assets/dist-react/911.js:2
 #: modules/hrm/assets/dist-react/950.js:2
+#: modules/hrm/assets/dist-react/958.js:4
 msgid "Next page"
 msgstr ""
 
@@ -35563,31 +36184,31 @@ msgstr ""
 
 #. Plugin Name of the plugin/theme
 #. Plugin Name of the plugin
-#: wp-erp.php
+#: wp-erp.php:3
 msgid "ERP"
 msgstr ""
 
 #. Plugin URI of the plugin/theme
 #. Plugin URI of the plugin
-#: wp-erp.php
+#: wp-erp.php:5
 msgid "https://wperp.com"
 msgstr ""
 
 #. Description of the plugin/theme
 #. Description of the plugin
-#: wp-erp.php
+#: wp-erp.php:4
 msgid "An Open Source ERP Solution for WordPress. Built-in HR, CRM and Accounting system for WordPress"
 msgstr ""
 
 #. Author of the plugin/theme
 #. Author of the plugin
-#: wp-erp.php
+#: wp-erp.php:6
 msgid "weDevs"
 msgstr ""
 
 #. Author URI of the plugin/theme
 #. Author URI of the plugin
-#: wp-erp.php
+#: wp-erp.php:7
 msgid "https://wedevs.com"
 msgstr ""
 
@@ -35890,7 +36511,6 @@ msgstr ""
 #: modules/hrm/assets/dist-react/79.js:2
 #: modules/hrm/assets/dist-react/139.js:1
 #: modules/hrm/assets/dist-react/406.js:1
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/503.js:7
 #: modules/hrm/assets/dist-react/575.js:12
 #: modules/hrm/assets/dist-react/633.js:5
@@ -35899,6 +36519,7 @@ msgstr ""
 #: modules/hrm/assets/dist-react/910.js:8
 #: modules/hrm/assets/dist-react/911.js:1
 #: modules/hrm/assets/dist-react/950.js:1
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "Toggle filters"
 msgstr ""
 
@@ -35921,7 +36542,6 @@ msgstr ""
 #: modules/hrm/assets/dist-react/79.js:2
 #: modules/hrm/assets/dist-react/139.js:1
 #: modules/hrm/assets/dist-react/406.js:1
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/503.js:7
 #: modules/hrm/assets/dist-react/573.js:15
 #: modules/hrm/assets/dist-react/575.js:12
@@ -35933,6 +36553,7 @@ msgstr ""
 #: modules/hrm/assets/dist-react/910.js:8
 #: modules/hrm/assets/dist-react/911.js:1
 #: modules/hrm/assets/dist-react/950.js:1
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "Rows per page"
 msgstr ""
 
@@ -35940,7 +36561,6 @@ msgstr ""
 #: modules/hrm/assets/dist-react/79.js:3
 #: modules/hrm/assets/dist-react/139.js:2
 #: modules/hrm/assets/dist-react/406.js:2
-#: modules/hrm/assets/dist-react/490.js:4
 #: modules/hrm/assets/dist-react/503.js:8
 #: modules/hrm/assets/dist-react/573.js:16
 #: modules/hrm/assets/dist-react/575.js:13
@@ -35952,6 +36572,7 @@ msgstr ""
 #: modules/hrm/assets/dist-react/910.js:9
 #: modules/hrm/assets/dist-react/911.js:2
 #: modules/hrm/assets/dist-react/950.js:2
+#: modules/hrm/assets/dist-react/958.js:4
 #, js-format
 msgid "Showing %1$d–%2$d of %3$d"
 msgstr ""
@@ -35959,7 +36580,6 @@ msgstr ""
 #: modules/hrm/assets/dist-react/79.js:3
 #: modules/hrm/assets/dist-react/139.js:2
 #: modules/hrm/assets/dist-react/406.js:2
-#: modules/hrm/assets/dist-react/490.js:4
 #: modules/hrm/assets/dist-react/503.js:8
 #: modules/hrm/assets/dist-react/573.js:16
 #: modules/hrm/assets/dist-react/575.js:13
@@ -35971,6 +36591,7 @@ msgstr ""
 #: modules/hrm/assets/dist-react/910.js:9
 #: modules/hrm/assets/dist-react/911.js:2
 #: modules/hrm/assets/dist-react/950.js:2
+#: modules/hrm/assets/dist-react/958.js:4
 #, js-format
 msgid "%1$d of %2$d"
 msgstr ""
@@ -36074,6 +36695,7 @@ msgstr ""
 #: modules/hrm/assets/dist-react/575.js:2
 #: modules/hrm/assets/dist-react/575.js:5
 #: modules/hrm/assets/dist-react/575.js:8
+#: modules/hrm/assets/dist-react/649.js:1
 #: modules/hrm/assets/dist-react/667.js:1
 #: modules/hrm/assets/dist-react/704.js:1
 #: modules/hrm/assets/dist-react/704.js:2
@@ -36323,6 +36945,7 @@ msgid "Create a new member of your team."
 msgstr ""
 
 #: modules/hrm/assets/dist-react/99.js:1
+#: modules/hrm/assets/dist-react/649.js:5
 msgid "Creating…"
 msgstr ""
 
@@ -36690,43 +37313,48 @@ msgid "Could not delete the announcement."
 msgstr ""
 
 #: modules/hrm/assets/dist-react/139.js:1
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/503.js:7
 #: modules/hrm/assets/dist-react/575.js:12
 #: modules/hrm/assets/dist-react/910.js:8
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "Last Week"
 msgstr ""
 
 #: modules/hrm/assets/dist-react/139.js:1
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/503.js:7
 #: modules/hrm/assets/dist-react/575.js:12
 #: modules/hrm/assets/dist-react/910.js:8
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "Last 3 Months"
 msgstr ""
 
 #: modules/hrm/assets/dist-react/139.js:1
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/503.js:7
 #: modules/hrm/assets/dist-react/575.js:12
 #: modules/hrm/assets/dist-react/910.js:8
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "Last 6 Months"
 msgstr ""
 
 #: modules/hrm/assets/dist-react/139.js:1
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/503.js:7
 #: modules/hrm/assets/dist-react/575.js:12
 #: modules/hrm/assets/dist-react/910.js:8
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "Custom range"
 msgstr ""
 
 #: modules/hrm/assets/dist-react/139.js:1
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/503.js:7
 #: modules/hrm/assets/dist-react/575.js:12
 #: modules/hrm/assets/dist-react/910.js:8
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "Select date range"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/170.js:1
+#: modules/hrm/assets/dist-react/813.js:4
+msgid "No reason given."
 msgstr ""
 
 #: modules/hrm/assets/dist-react/170.js:1
@@ -36742,6 +37370,7 @@ msgid "Day"
 msgstr ""
 
 #: modules/hrm/assets/dist-react/170.js:1
+#: modules/hrm/assets/dist-react/649.js:3
 msgid "Previous"
 msgstr ""
 
@@ -36750,12 +37379,12 @@ msgid "Calendar view"
 msgstr ""
 
 #: modules/hrm/assets/dist-react/170.js:1
-#: modules/hrm/assets/dist-react/490.js:1
-#: modules/hrm/assets/dist-react/490.js:2
-#: modules/hrm/assets/dist-react/490.js:3
 #: modules/hrm/assets/dist-react/575.js:5
 #: modules/hrm/assets/dist-react/704.js:2
 #: modules/hrm/assets/dist-react/910.js:5
+#: modules/hrm/assets/dist-react/958.js:1
+#: modules/hrm/assets/dist-react/958.js:2
+#: modules/hrm/assets/dist-react/958.js:3
 msgid "All Departments"
 msgstr ""
 
@@ -36900,98 +37529,6 @@ msgstr ""
 #: modules/hrm/assets/dist-react/406.js:1
 #: modules/hrm/assets/dist-react/950.js:1
 msgid "Could not load the list."
-msgstr ""
-
-#: modules/hrm/assets/dist-react/490.js:1
-msgid "No records found."
-msgstr ""
-
-#: modules/hrm/assets/dist-react/490.js:1
-msgid "Could not load the report."
-msgstr ""
-
-#: modules/hrm/assets/dist-react/490.js:1
-msgid "Under 18"
-msgstr ""
-
-#: modules/hrm/assets/dist-react/490.js:1
-msgid "65+"
-msgstr ""
-
-#: modules/hrm/assets/dist-react/490.js:1
-msgid "Age Breakdown"
-msgstr ""
-
-#: modules/hrm/assets/dist-react/490.js:1
-msgid "No employee data available."
-msgstr ""
-
-#: modules/hrm/assets/dist-react/490.js:1
-msgid "Gender Ratio"
-msgstr ""
-
-#: modules/hrm/assets/dist-react/490.js:1
-msgid "Employee Gender Ratio By Department"
-msgstr ""
-
-#: modules/hrm/assets/dist-react/490.js:1
-msgid "Could not load the headcount report."
-msgstr ""
-
-#. translators: %s: the date the figures were read.
-#: modules/hrm/assets/dist-react/490.js:2
-#, js-format
-msgid "as of %s"
-msgstr ""
-
-#: modules/hrm/assets/dist-react/490.js:2
-msgid "No employees match these filters."
-msgstr ""
-
-#: modules/hrm/assets/dist-react/490.js:2
-#: modules/hrm/assets/dist-react/490.js:3
-#: modules/hrm/assets/dist-react/573.js:9
-#: modules/hrm/assets/dist-react/785.js:9
-msgid "Load more"
-msgstr ""
-
-#. translators: %d: number of years
-#: modules/hrm/assets/dist-react/490.js:3
-#, js-format
-msgid "%d Year"
-msgstr ""
-
-#: modules/hrm/assets/dist-react/490.js:3
-#, js-format
-msgid "%d Years"
-msgstr ""
-
-#: modules/hrm/assets/dist-react/490.js:3
-msgid "Could not load the leave report."
-msgstr ""
-
-#: modules/hrm/assets/dist-react/490.js:3
-msgid "No records match these filters."
-msgstr ""
-
-#: modules/hrm/assets/dist-react/490.js:3
-msgid "No record found."
-msgstr ""
-
-#: modules/hrm/assets/dist-react/490.js:3
-msgid "This report shows each employee's leave balance by leave type. It fills in once employees have a leave policy assigned."
-msgstr ""
-
-#: modules/hrm/assets/dist-react/490.js:3
-msgid "No reports available."
-msgstr ""
-
-#: modules/hrm/assets/dist-react/490.js:3
-msgid "Upgrade to view"
-msgstr ""
-
-#: modules/hrm/assets/dist-react/490.js:3
-msgid "View report"
 msgstr ""
 
 #: modules/hrm/assets/dist-react/503.js:1
@@ -37915,6 +38452,13 @@ msgstr ""
 
 #: modules/hrm/assets/dist-react/573.js:9
 #: modules/hrm/assets/dist-react/785.js:9
+#: modules/hrm/assets/dist-react/958.js:2
+#: modules/hrm/assets/dist-react/958.js:3
+msgid "Load more"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/573.js:9
+#: modules/hrm/assets/dist-react/785.js:9
 msgid "Delete note?"
 msgstr ""
 
@@ -38701,16 +39245,6 @@ msgstr ""
 
 #: modules/hrm/assets/dist-react/575.js:5
 #: modules/hrm/assets/dist-react/910.js:5
-msgid "Reject leave request"
-msgstr ""
-
-#: modules/hrm/assets/dist-react/575.js:5
-#: modules/hrm/assets/dist-react/910.js:5
-msgid "Approve leave request"
-msgstr ""
-
-#: modules/hrm/assets/dist-react/575.js:5
-#: modules/hrm/assets/dist-react/910.js:5
 #, js-format
 msgid "Reject %1$s’s %2$s request? You can add a note explaining why."
 msgstr ""
@@ -38833,6 +39367,11 @@ msgstr ""
 #: modules/hrm/assets/dist-react/575.js:8
 #: modules/hrm/assets/dist-react/910.js:8
 msgid "Leave request status"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/575.js:8
+#: modules/hrm/assets/dist-react/910.js:8
+msgid "Search name or employee ID"
 msgstr ""
 
 #: modules/hrm/assets/dist-react/575.js:8
@@ -39337,6 +39876,411 @@ msgstr ""
 msgid "More import / export options"
 msgstr ""
 
+#: modules/hrm/assets/dist-react/649.js:1
+#: modules/hrm/assets/dist-react/649.js:4
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Read only"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:1
+msgid "Read & write"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:1
+msgid "Full (incl. delete)"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:1
+#: modules/hrm/assets/dist-react/employees.js:3
+msgid "No access"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:1
+msgid "Access by role"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:1
+msgid "Choose which HR features each role may use through an AI assistant. This only narrows things: a person can never do more over MCP than they can in the HR screens."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:1
+msgid "Access rules saved."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:1
+msgid "Could not save access rules."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:1
+msgid "Save access"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:1
+msgid "Feature"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:1
+#: modules/hrm/assets/dist-react/649.js:6
+#: modules/hrm/assets/dist-react/employees.js:3
+msgid "Pro"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:2
+#: modules/hrm/assets/dist-react/649.js:3
+#, js-format
+msgid "%1$s access for %2$s"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:2
+msgid "Individual access"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:2
+msgid "Give one person something different from their role. A rule here replaces their role's access completely, so it can grant more or less — or block them from connecting at all."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:2
+msgid "Search a person by name or email to add…"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:2
+msgid "Search users"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:2
+msgid "No individual rules. Everyone gets what their role allows."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:2
+msgid "Blocked — click to unblock"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:2
+msgid "Block"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:2
+msgid "Remove individual rule"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:2
+msgid "This person cannot connect an AI assistant, whatever their role allows."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:3
+msgid "Could not load activity."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:3
+msgid "When"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:3
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "User"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:3
+msgid "Tool"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:3
+msgid "Success"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:3
+msgid "Failed"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:3
+msgid "Refused"
+msgstr ""
+
+#. translators: 1: current page, 2: total pages.
+#: modules/hrm/assets/dist-react/649.js:4
+#, js-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:4
+msgid "No activity yet."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:4
+msgid "Every tool an AI assistant runs, and every one it is refused, is listed here."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:4
+msgid "Never"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:4
+msgid "Copied"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:4
+msgid "Could not load access tokens."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:4
+msgid "AI connections are switched off."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:4
+msgid "Turn the MCP server on in the Settings tab to let people connect AI assistants to HR."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:4
+msgid "Your administrator has not turned on AI connections for this site."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:4
+msgid "You have not been given access yet."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:4
+msgid "Ask your administrator to allow your role, or you individually, to use HR through an AI assistant."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:4
+msgid "What you can use"
+msgstr ""
+
+#. translators: %d: number of tools.
+#: modules/hrm/assets/dist-react/649.js:5
+#, js-format
+msgid "An AI assistant connected with your token acts as you. It can use %d tools, limited to what you can already do in HR and to the features below."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Access tokens"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "A token is the password an AI app uses to act as you. Create one per app so you can revoke them separately."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Show only mine"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Show everyone's"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Token name, e.g. Claude Desktop"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Token name"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Token scope"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Could not create the token."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Give the token a name, like the app you will use it in."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Create token"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "A read-only token can never change anything, whatever your own access is."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Copy this token now. It is shown once and cannot be recovered."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Copy token"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "No tokens yet."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Scope"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+#: modules/hrm/assets/dist-react/763.js:1
+msgid "Created"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Last used"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Full"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Revoked"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Token revoked. Any app using it has lost access."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Could not revoke the token."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Revoke"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Connect your AI app"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Your new token is already filled in below."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Create a token above, then replace YOUR_TOKEN below with it."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Server URL"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Copy server URL"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Claude on the web, desktop and mobile"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "No token needed. In Claude, open Settings → Connectors → Add custom connector and paste the server URL. Claude sends you here to sign in and approve, and appears in the list above once connected. This site must be reachable from the internet over HTTPS."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Claude Code"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Copy Claude Code command"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Cursor, VS Code and other apps that take a JSON config"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Copy JSON config"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Could not save settings."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "MCP server"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "When on, people you have given access can connect AI assistants such as Claude or Cursor to HR. Each assistant acts as the person whose token it uses. When off, the endpoint does not exist and every token stops working."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "MCP server turned on."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "MCP server turned off."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Allowed browser origins"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Only needed for AI apps that run inside a web browser. One origin per line, e.g. https://example.com. Desktop and command-line apps are not affected."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Keep activity for (days)"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Older entries in the activity log are deleted nightly. Use 0 to keep everything."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Settings saved."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:5
+msgid "Could not save the tool list."
+msgstr ""
+
+#. translators: 1: enabled tool count, 2: total tool count.
+#: modules/hrm/assets/dist-react/649.js:6
+#, js-format
+msgid "%1$d of %2$d tools are on. Switching a tool off removes it for everyone."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:6
+msgid "Search tools…"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:6
+msgid "Search tools"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:7
+#, js-format
+msgid "All %s tools"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:7
+msgid "Read"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:7
+msgid "Write"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:7
+msgid "Could not load the AI connection settings."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:7
+msgid "Connect"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:7
+msgid "Access"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:7
+msgid "Activity"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:7
+#: modules/hrm/assets/dist-react/employees.js:2
+msgid "AI Connection"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/649.js:7
+msgid "Connect an AI assistant to HR using the Model Context Protocol (MCP). The assistant works as you, with your permissions."
+msgstr ""
+
 #: modules/hrm/assets/dist-react/667.js:1
 msgid "Could not load financial years."
 msgstr ""
@@ -39482,10 +40426,6 @@ msgstr ""
 
 #: modules/hrm/assets/dist-react/763.js:1
 msgid "Select all on this page"
-msgstr ""
-
-#: modules/hrm/assets/dist-react/763.js:1
-msgid "Created"
 msgstr ""
 
 #: modules/hrm/assets/dist-react/763.js:1
@@ -39914,6 +40854,113 @@ msgstr ""
 msgid "Could not delete the designation."
 msgstr ""
 
+#: modules/hrm/assets/dist-react/958.js:1
+#: modules/hrm/assets/dist-react/employees.js:2
+#: modules/hrm/assets/dist-react/employees.js:3
+msgid "Blood Group Profile"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:1
+msgid "No records found."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:1
+msgid "Could not load the report."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:1
+msgid "Under 18"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:1
+msgid "65+"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:1
+msgid "Age Breakdown"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:1
+msgid "No employee data available."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:1
+msgid "Gender Ratio"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:1
+msgid "Employee Gender Ratio By Department"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:1
+msgid "All blood groups"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:1
+msgid "Blood Group Ratio"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:1
+msgid "Blood group"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:1
+msgid "No employees in this group."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:1
+msgid "Could not load the headcount report."
+msgstr ""
+
+#. translators: %s: the date the figures were read.
+#: modules/hrm/assets/dist-react/958.js:2
+#, js-format
+msgid "as of %s"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:2
+msgid "No employees match these filters."
+msgstr ""
+
+#. translators: %d: number of years
+#: modules/hrm/assets/dist-react/958.js:3
+#, js-format
+msgid "%d Year"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:3
+#, js-format
+msgid "%d Years"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:3
+msgid "Could not load the leave report."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:3
+msgid "No records match these filters."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:3
+msgid "No record found."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:3
+msgid "This report shows each employee's leave balance by leave type. It fills in once employees have a leave policy assigned."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:3
+msgid "No reports available."
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:3
+msgid "Upgrade to view"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/958.js:3
+msgid "View report"
+msgstr ""
+
 #: modules/hrm/assets/dist-react/employees.js:1
 #: modules/hrm/assets/dist-react/employees.js:2
 msgid "WP-ERP HR"
@@ -39978,6 +41025,10 @@ msgstr ""
 
 #: modules/hrm/assets/dist-react/employees.js:2
 msgid "My profile"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/employees.js:2
+msgid "AI connection"
 msgstr ""
 
 #: modules/hrm/assets/dist-react/employees.js:2
@@ -40147,10 +41198,6 @@ msgid "Reactivating…"
 msgstr ""
 
 #: modules/hrm/assets/dist-react/employees.js:2
-msgid "Terminate employee"
-msgstr ""
-
-#: modules/hrm/assets/dist-react/employees.js:2
 #, js-format
 msgid "Record the termination details for %s."
 msgstr ""
@@ -40192,10 +41239,6 @@ msgstr ""
 #: modules/hrm/assets/dist-react/employees.js:3
 #: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Reload"
-msgstr ""
-
-#: modules/hrm/assets/dist-react/employees.js:3
-msgid "No access"
 msgstr ""
 
 #: modules/hrm/assets/dist-react/employees.js:3
@@ -40339,6 +41382,10 @@ msgid "Workforce differentiation by gender"
 msgstr ""
 
 #: modules/hrm/assets/dist-react/employees.js:3
+msgid "Employees by blood group"
+msgstr ""
+
+#: modules/hrm/assets/dist-react/employees.js:3
 msgid "Headcount by month and department"
 msgstr ""
 
@@ -40360,10 +41407,6 @@ msgstr ""
 
 #: modules/hrm/assets/dist-react/employees.js:3
 msgid "Daily attendance logs"
-msgstr ""
-
-#: modules/hrm/assets/dist-react/employees.js:3
-msgid "Pro"
 msgstr ""
 
 #: modules/hrm/assets/dist-react/employees.js:3
