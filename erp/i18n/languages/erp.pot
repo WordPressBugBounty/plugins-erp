@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-15T06:13:11+00:00\n"
-"Project-Id-Version: ERP 2.1.0\n"
+"POT-Creation-Date: 2026-12-18T09:21:39+00:00\n"
+"Project-Id-Version: ERP 2.1.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-erp\n"
 "X-Domain: erp\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -16500,11 +16500,11 @@ msgid "Create Invoice"
 msgstr ""
 
 #: includes/Admin/Ajax.php:50
-#: includes/Admin/Ajax.php:585
-#: includes/Admin/Ajax.php:688
-#: includes/Admin/Ajax.php:836
-#: includes/Admin/Ajax.php:983
-#: includes/Admin/Ajax.php:1032
+#: includes/Admin/Ajax.php:608
+#: includes/Admin/Ajax.php:711
+#: includes/Admin/Ajax.php:859
+#: includes/Admin/Ajax.php:1006
+#: includes/Admin/Ajax.php:1055
 #: includes/License.php:196
 #: modules/crm/includes/AjaxHandler.php:122
 #: modules/crm/includes/AjaxHandler.php:243
@@ -16639,48 +16639,48 @@ msgstr ""
 msgid "The file is not a valid CSV file! Please provide a valid one."
 msgstr ""
 
-#: includes/Admin/Ajax.php:123
+#: includes/Admin/Ajax.php:124
 #: modules/accounting/includes/functions/products.php:441
 #: modules/accounting/includes/functions/products.php:452
 msgid "No data found to import!"
 msgstr ""
 
-#: includes/Admin/Ajax.php:140
+#: includes/Admin/Ajax.php:141
 msgid "Something went wrong or items already exist"
 msgstr ""
 
-#: includes/Admin/Ajax.php:143
+#: includes/Admin/Ajax.php:144
 msgid "%d items have been imported successfully"
 msgstr ""
 
-#: includes/Admin/Ajax.php:354
+#: includes/Admin/Ajax.php:377
 msgid "You can only import your own contacts"
 msgstr ""
 
-#: includes/Admin/Ajax.php:597
+#: includes/Admin/Ajax.php:620
 msgid "Audit log entry does not exist."
 msgstr ""
 
-#: includes/Admin/Ajax.php:611
-#: includes/Admin/Ajax.php:619
+#: includes/Admin/Ajax.php:634
+#: includes/Admin/Ajax.php:642
 msgid "Field/Items"
 msgstr ""
 
-#: includes/Admin/Ajax.php:612
-#: includes/Admin/Ajax.php:620
+#: includes/Admin/Ajax.php:635
+#: includes/Admin/Ajax.php:643
 msgid "Old Value"
 msgstr ""
 
-#: includes/Admin/Ajax.php:613
-#: includes/Admin/Ajax.php:621
+#: includes/Admin/Ajax.php:636
+#: includes/Admin/Ajax.php:644
 msgid "New Value"
 msgstr ""
 
-#: includes/Admin/Ajax.php:668
+#: includes/Admin/Ajax.php:691
 msgid "Log changes"
 msgstr ""
 
-#: includes/Admin/Ajax.php:683
+#: includes/Admin/Ajax.php:706
 #: includes/Framework/Traits/Ajax.php:19
 #: modules/crm/includes/AjaxHandler.php:118
 #: modules/crm/includes/AjaxHandler.php:239
@@ -16730,46 +16730,46 @@ msgstr ""
 msgid "Error: Nonce verification failed"
 msgstr ""
 
-#: includes/Admin/Ajax.php:694
-#: includes/Admin/Ajax.php:755
+#: includes/Admin/Ajax.php:717
+#: includes/Admin/Ajax.php:778
 #: includes/Settings/Ajax.php:340
 #: modules/hrm/includes/API/V2/EmployeeUserController.php:116
 #: modules/hrm/includes/AjaxHandler.php:1404
 msgid "No email address provided"
 msgstr ""
 
-#: includes/Admin/Ajax.php:751
+#: includes/Admin/Ajax.php:774
 #: includes/Settings/Ajax.php:329
 msgid "No host address provided"
 msgstr ""
 
-#: includes/Admin/Ajax.php:759
+#: includes/Admin/Ajax.php:782
 #: includes/Settings/Ajax.php:344
 msgid "No email password provided"
 msgstr ""
 
-#: includes/Admin/Ajax.php:763
+#: includes/Admin/Ajax.php:786
 #: includes/Settings/Ajax.php:333
 msgid "No port address provided"
 msgstr ""
 
-#: includes/Admin/Ajax.php:781
+#: includes/Admin/Ajax.php:804
 msgid "Your IMAP connection is established."
 msgstr ""
 
-#: includes/Admin/Ajax.php:817
+#: includes/Admin/Ajax.php:840
 msgid "No credential set yet !"
 msgstr ""
 
-#: includes/Admin/Ajax.php:956
-#: includes/Admin/Ajax.php:1070
+#: includes/Admin/Ajax.php:979
+#: includes/Admin/Ajax.php:1093
 #: includes/Promotion.php:257
 #: modules/accounting/Accounting.php:138
 msgid "Invalid nonce"
 msgstr ""
 
-#: includes/Admin/Ajax.php:960
-#: includes/Admin/Ajax.php:1075
+#: includes/Admin/Ajax.php:983
+#: includes/Admin/Ajax.php:1098
 #: includes/Lib/WeFormsUpsell.php:312
 #: includes/Lib/WeFormsUpsell.php:414
 #: includes/Promotion.php:261
@@ -16777,23 +16777,23 @@ msgstr ""
 msgid "You have no permission to do that"
 msgstr ""
 
-#: includes/Admin/Ajax.php:1012
+#: includes/Admin/Ajax.php:1035
 msgid "Redirecting..."
 msgstr ""
 
-#: includes/Admin/Ajax.php:1015
+#: includes/Admin/Ajax.php:1038
 msgid "Invalid input."
 msgstr ""
 
-#: includes/Admin/Ajax.php:1038
+#: includes/Admin/Ajax.php:1061
 msgid "Invalid confirmation text. Please give valid confirmation text."
 msgstr ""
 
-#: includes/Admin/Ajax.php:1044
+#: includes/Admin/Ajax.php:1067
 msgid "Sorry, Something went wrong. Please try again !"
 msgstr ""
 
-#: includes/Admin/Ajax.php:1049
+#: includes/Admin/Ajax.php:1072
 msgid "Resetted WP ERP successfully. You will be redirected soon. Please Setup WP ERP again or Skip to continue."
 msgstr ""
 
@@ -16989,8 +16989,8 @@ msgstr ""
 #: includes/Admin/views/company-editor.php:75
 #: modules/accounting/assets/src/admin/components/people/PeopleModal.vue:95
 #: modules/crm/includes/functions-customer.php:3373
-#: modules/crm/views/company/single.php:98
-#: modules/crm/views/contact/single.php:101
+#: modules/crm/views/company/single.php:99
+#: modules/crm/views/contact/single.php:102
 #: modules/crm/views/js-templates/new-customer.php:222
 #: modules/hrm/views/employee/tab-general.php:107
 #: modules/hrm/views/js-templates/new-employee.php:505
@@ -17308,8 +17308,8 @@ msgstr ""
 #: includes/Company.php:44
 #: modules/accounting/assets/src/admin/components/people/PeopleModal.vue:91
 #: modules/crm/includes/functions-customer.php:1909
-#: modules/crm/views/company/single.php:96
-#: modules/crm/views/contact/single.php:99
+#: modules/crm/views/company/single.php:97
+#: modules/crm/views/contact/single.php:100
 #: modules/crm/views/js-templates/new-customer.php:215
 #: modules/hrm/views/employee/tab-general.php:106
 #: modules/hrm/views/js-templates/new-employee.php:497
@@ -17439,8 +17439,8 @@ msgstr ""
 #: modules/crm/assets/js/crm-contacts.js:282
 #: modules/crm/includes/functions-customer.php:1867
 #: modules/crm/includes/functions-customer.php:3343
-#: modules/crm/views/company/single.php:91
-#: modules/crm/views/contact/single.php:94
+#: modules/crm/views/company/single.php:92
+#: modules/crm/views/contact/single.php:95
 #: modules/hrm/views/js-templates/new-employee.php:375
 #: modules/hrm/assets/dist-react/99.js:1
 #: modules/hrm/assets/dist-react/573.js:4
@@ -17454,8 +17454,8 @@ msgstr ""
 #: modules/accounting/assets/src/admin/components/people/PeopleModal.vue:79
 #: modules/accounting/assets/src/admin/components/userinfo/UserBasic.vue:34
 #: modules/crm/includes/functions-customer.php:3358
-#: modules/crm/views/company/single.php:92
-#: modules/crm/views/contact/single.php:95
+#: modules/crm/views/company/single.php:93
+#: modules/crm/views/contact/single.php:96
 msgid "Fax"
 msgstr ""
 
@@ -17480,8 +17480,8 @@ msgstr ""
 #: modules/accounting/assets/src/admin/components/userinfo/UserBasic.vue:30
 #: modules/crm/includes/functions-customer.php:1895
 #: modules/crm/includes/functions-customer.php:3353
-#: modules/crm/views/company/single.php:93
-#: modules/crm/views/contact/single.php:96
+#: modules/crm/views/company/single.php:94
+#: modules/crm/views/contact/single.php:97
 #: modules/crm/views/js-templates/new-customer.php:183
 #: modules/hrm/views/js-templates/new-employee.php:466
 #: modules/hrm/assets/dist-react/99.js:1
@@ -18238,8 +18238,8 @@ msgstr ""
 
 #: includes/Company.php:45
 #: modules/crm/includes/functions-customer.php:3378
-#: modules/crm/views/company/single.php:97
-#: modules/crm/views/contact/single.php:100
+#: modules/crm/views/company/single.php:98
+#: modules/crm/views/contact/single.php:101
 #: modules/hrm/views/employee/tab-general.php:108
 #: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/onboarding.js:1
@@ -18595,7 +18595,7 @@ msgstr ""
 #: modules/crm/includes/functions-customer.php:4420
 #: modules/crm/includes/functions-dashboard.php:298
 #: modules/crm/views/activities.php:8
-#: modules/crm/views/company/single.php:198
+#: modules/crm/views/company/single.php:199
 #: modules/crm/views/company.php:22
 #: modules/crm/views/contact-groups.php:9
 #: modules/crm/views/contact-tag/contacts.php:3
@@ -18626,7 +18626,7 @@ msgstr ""
 #: includes/Framework/views/status-report.php:102
 #: modules/crm/includes/functions-customer.php:4421
 #: modules/crm/includes/functions-dashboard.php:327
-#: modules/crm/views/contact/single.php:204
+#: modules/crm/views/contact/single.php:205
 msgid "Companies"
 msgstr ""
 
@@ -19146,7 +19146,7 @@ msgstr ""
 #: modules/accounting/assets/src/admin/components/people/People.vue:82
 #: modules/crm/includes/ContactGroupListTable.php:87
 #: modules/crm/includes/ContactSubscriberListTable.php:170
-#: modules/crm/views/company/single.php:90
+#: modules/crm/views/company/single.php:91
 #: modules/crm/views/js-templates/new-contact-group.php:5
 #: modules/hrm/includes/Employee.php:1579
 #: modules/hrm/includes/LeaveReportEmployeeBased.php:135
@@ -20148,8 +20148,8 @@ msgstr ""
 #: modules/accounting/assets/src/admin/components/transactions/TransactionsFilter.vue:67
 #: modules/crm/assets/js/crm-contacts.js:742
 #: modules/crm/assets/js/vue-table.js:402
-#: modules/crm/views/company/single.php:155
-#: modules/crm/views/contact/single.php:162
+#: modules/crm/views/company/single.php:156
+#: modules/crm/views/contact/single.php:163
 #: modules/crm/views/js-templates/customer-email-note.php:66
 #: modules/crm/views/js-templates/customer-log-activity.php:77
 #: modules/crm/views/js-templates/customer-newnote.php:42
@@ -20531,91 +20531,91 @@ msgstr ""
 msgid "No value provided"
 msgstr ""
 
-#: includes/functions-people.php:589
+#: includes/functions-people.php:628
 msgid "No user type provided."
 msgstr ""
 
-#: includes/functions-people.php:594
+#: includes/functions-people.php:633
 msgid "The people type is invalid."
 msgstr ""
 
-#: includes/functions-people.php:602
+#: includes/functions-people.php:641
 msgid "You must need to fill up both first name and email fields"
 msgstr ""
 
-#: includes/functions-people.php:605
+#: includes/functions-people.php:644
 #: modules/hrm/includes/Employee.php:294
 msgid "Please provide a valid first name"
 msgstr ""
 
-#: includes/functions-people.php:609
+#: includes/functions-people.php:648
 #: modules/hrm/includes/Employee.php:306
 msgid "Please provide a valid last name"
 msgstr ""
 
-#: includes/functions-people.php:618
+#: includes/functions-people.php:657
 msgid "You must need to fill up both Company name and email fields"
 msgstr ""
 
-#: includes/functions-people.php:621
+#: includes/functions-people.php:660
 msgid "Please provide a valid company name"
 msgstr ""
 
-#: includes/functions-people.php:628
+#: includes/functions-people.php:667
 #: modules/crm/includes/Subscription.php:270
 msgid "Please provide a valid email address"
 msgstr ""
 
-#: includes/functions-people.php:632
+#: includes/functions-people.php:671
 msgid "Please select a valid life stage"
 msgstr ""
 
-#: includes/functions-people.php:636
+#: includes/functions-people.php:675
 #: modules/hrm/includes/Employee.php:385
 msgid "Please provide a valid phone number"
 msgstr ""
 
-#: includes/functions-people.php:640
+#: includes/functions-people.php:679
 #: modules/hrm/includes/Employee.php:393
 msgid "Please provide a valid date of birth"
 msgstr ""
 
-#: includes/functions-people.php:644
+#: includes/functions-people.php:683
 msgid "Please provide a valid age"
 msgstr ""
 
-#: includes/functions-people.php:648
+#: includes/functions-people.php:687
 #: modules/hrm/includes/Employee.php:381
 msgid "Please provide a valid mobile number"
 msgstr ""
 
-#: includes/functions-people.php:652
+#: includes/functions-people.php:691
 msgid "Please provide a valid website"
 msgstr ""
 
-#: includes/functions-people.php:656
+#: includes/functions-people.php:695
 msgid "Please provide a valid fax number"
 msgstr ""
 
-#: includes/functions-people.php:660
+#: includes/functions-people.php:699
 #: modules/hrm/includes/Employee.php:421
 msgid "Please provide a valid city name"
 msgstr ""
 
-#: includes/functions-people.php:664
+#: includes/functions-people.php:703
 #: modules/hrm/includes/Employee.php:425
 msgid "Please provide a valid postal code"
 msgstr ""
 
-#: includes/functions-people.php:668
+#: includes/functions-people.php:707
 msgid "Please select a valid contact source"
 msgstr ""
 
-#: includes/functions-people.php:719
+#: includes/functions-people.php:770
 msgid "Something went wrong, please try again"
 msgstr ""
 
-#: includes/functions-people.php:1030
+#: includes/functions-people.php:1083
 #: modules/crm/includes/functions-customer.php:4173
 #: modules/crm/includes/functions-customer.php:4193
 #: modules/crm/includes/functions-customer.php:4212
@@ -23273,7 +23273,7 @@ msgstr ""
 #: modules/crm/includes/SubscriptionWidget.php:181
 #: modules/crm/includes/functions-customer.php:2092
 #: modules/crm/includes/functions-customer.php:3323
-#: modules/crm/views/contact/single.php:90
+#: modules/crm/views/contact/single.php:91
 #: modules/crm/views/js-templates/new-customer.php:54
 #: modules/hrm/views/employee/tab-general.php:17
 #: modules/hrm/views/js-templates/new-employee.php:45
@@ -23291,7 +23291,7 @@ msgstr ""
 #: modules/crm/includes/SubscriptionWidget.php:182
 #: modules/crm/includes/functions-customer.php:2106
 #: modules/crm/includes/functions-customer.php:3328
-#: modules/crm/views/contact/single.php:91
+#: modules/crm/views/contact/single.php:92
 #: modules/crm/views/js-templates/new-customer.php:64
 #: modules/hrm/views/employee/tab-general.php:18
 #: modules/hrm/views/js-templates/new-employee.php:70
@@ -23319,8 +23319,8 @@ msgstr ""
 #: modules/accounting/assets/src/admin/components/people/PeopleModal.vue:84
 #: modules/crm/includes/functions-customer.php:1921
 #: modules/crm/includes/functions-customer.php:3363
-#: modules/crm/views/company/single.php:94
-#: modules/crm/views/contact/single.php:97
+#: modules/crm/views/company/single.php:95
+#: modules/crm/views/contact/single.php:98
 #: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Street 1"
@@ -23330,8 +23330,8 @@ msgstr ""
 #: modules/accounting/assets/src/admin/components/people/PeopleModal.vue:88
 #: modules/crm/includes/functions-customer.php:1935
 #: modules/crm/includes/functions-customer.php:3368
-#: modules/crm/views/company/single.php:95
-#: modules/crm/views/contact/single.php:98
+#: modules/crm/views/company/single.php:96
+#: modules/crm/views/contact/single.php:99
 #: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Street 2"
@@ -23515,8 +23515,8 @@ msgstr ""
 #: modules/accounting/assets/src/admin/components/tax/NewTaxAgency.vue:7
 #: modules/accounting/assets/src/admin/components/tax/NewTaxCategory.vue:7
 #: modules/accounting/assets/src/admin/components/tax/NewTaxZone.vue:7
-#: modules/crm/views/company/single.php:182
-#: modules/crm/views/contact/single.php:188
+#: modules/crm/views/company/single.php:183
+#: modules/crm/views/contact/single.php:189
 #: modules/hrm/assets/dist-react/573.js:2
 #: modules/hrm/assets/dist-react/785.js:2
 msgid "Add"
@@ -26062,7 +26062,7 @@ msgid "Email Address"
 msgstr ""
 
 #: modules/crm/assets/js/crm-contacts.js:286
-#: modules/crm/views/contact/single.php:104
+#: modules/crm/views/contact/single.php:105
 msgid "Life stage"
 msgstr ""
 
@@ -26482,7 +26482,7 @@ msgstr ""
 msgid "No company or contact found"
 msgstr ""
 
-#: modules/crm/includes/AjaxHandler.php:332
+#: modules/crm/includes/AjaxHandler.php:331
 #: modules/crm/includes/AjaxHandler.php:514
 msgid "You don't have any permission to add new contact"
 msgstr ""
@@ -26824,8 +26824,8 @@ msgstr ""
 #: modules/crm/includes/ContactForms/ERPSettingsContactForms.php:67
 #: modules/crm/includes/ContactGroupListTable.php:210
 #: modules/crm/includes/functions-customer.php:2000
-#: modules/crm/views/company/single.php:204
-#: modules/crm/views/contact/single.php:210
+#: modules/crm/views/company/single.php:205
+#: modules/crm/views/contact/single.php:211
 #: modules/crm/views/js-templates/customer-import-users.php:88
 #: modules/crm/views/js-templates/customer-import.php:107
 #: modules/crm/views/js-templates/new-customer.php:265
@@ -26837,8 +26837,8 @@ msgid "Select Contact Group"
 msgstr ""
 
 #: modules/crm/includes/ContactForms/ERPSettingsContactForms.php:69
-#: modules/crm/views/company/single.php:107
-#: modules/crm/views/contact/single.php:111
+#: modules/crm/views/company/single.php:108
+#: modules/crm/views/contact/single.php:112
 #: modules/crm/views/js-templates/customer-import-users.php:51
 #: modules/crm/views/js-templates/customer-import.php:63
 #: modules/crm/views/js-templates/new-customer.php:120
@@ -27418,8 +27418,8 @@ msgstr ""
 
 #: modules/crm/includes/functions-customer.php:1960
 #: modules/crm/includes/functions-customer.php:3383
-#: modules/crm/views/company/single.php:99
-#: modules/crm/views/contact/single.php:102
+#: modules/crm/views/company/single.php:100
+#: modules/crm/views/contact/single.php:103
 #: modules/hrm/assets/dist-react/633.js:3
 #: modules/hrm/assets/dist-react/onboarding.js:1
 msgid "Postal Code"
@@ -27655,8 +27655,8 @@ msgid "You are not allowed to create a user with the selected role"
 msgstr ""
 
 #: modules/crm/includes/functions-customer.php:4339
-#: modules/crm/views/company/single.php:167
-#: modules/crm/views/contact/single.php:173
+#: modules/crm/views/company/single.php:168
+#: modules/crm/views/contact/single.php:174
 msgid "Tag"
 msgstr ""
 
@@ -27967,20 +27967,20 @@ msgstr ""
 msgid "Edit this Company"
 msgstr ""
 
-#: modules/crm/views/company/single.php:31
-#: modules/crm/views/contact/single.php:33
+#: modules/crm/views/company/single.php:32
+#: modules/crm/views/contact/single.php:34
 msgid "Make WP User"
 msgstr ""
 
-#: modules/crm/views/company/single.php:31
-#: modules/crm/views/contact/single.php:33
+#: modules/crm/views/company/single.php:32
+#: modules/crm/views/contact/single.php:34
 msgid "Make this contact as a WP User"
 msgstr ""
 
-#: modules/crm/views/company/single.php:86
-#: modules/crm/views/company/single.php:166
-#: modules/crm/views/contact/single.php:86
-#: modules/crm/views/contact/single.php:172
+#: modules/crm/views/company/single.php:87
+#: modules/crm/views/company/single.php:167
+#: modules/crm/views/contact/single.php:87
+#: modules/crm/views/contact/single.php:173
 #: modules/hrm/views/employee/tab-general.php:9
 #: modules/hrm/views/employee/tab-general.php:41
 #: modules/hrm/views/employee/tab-general.php:92
@@ -27992,55 +27992,55 @@ msgstr ""
 msgid "Click to toggle"
 msgstr ""
 
-#: modules/crm/views/company/single.php:87
-#: modules/crm/views/contact/single.php:87
+#: modules/crm/views/company/single.php:88
+#: modules/crm/views/contact/single.php:88
 #: modules/hrm/views/employee/tab-general.php:5
 #: modules/hrm/assets/dist-react/573.js:4
 #: modules/hrm/assets/dist-react/785.js:4
 msgid "Basic Info"
 msgstr ""
 
-#: modules/crm/views/company/single.php:100
-#: modules/crm/views/contact/single.php:103
+#: modules/crm/views/company/single.php:101
+#: modules/crm/views/contact/single.php:104
 msgid "Source"
 msgstr ""
 
-#: modules/crm/views/company/single.php:129
-#: modules/crm/views/contact/single.php:133
+#: modules/crm/views/company/single.php:130
+#: modules/crm/views/contact/single.php:134
 msgid "Nobody"
-msgstr ""
-
-#: modules/crm/views/company/single.php:144
-#: modules/crm/views/contact/single.php:150
-msgid "Search a crm agent"
 msgstr ""
 
 #: modules/crm/views/company/single.php:145
 #: modules/crm/views/contact/single.php:151
+msgid "Search a crm agent"
+msgstr ""
+
+#: modules/crm/views/company/single.php:146
+#: modules/crm/views/contact/single.php:152
 msgid "Select a agent"
 msgstr ""
 
-#: modules/crm/views/company/single.php:154
-#: modules/crm/views/contact/single.php:161
+#: modules/crm/views/company/single.php:155
+#: modules/crm/views/contact/single.php:162
 #: modules/hrm/assets/dist-react/79.js:1
 msgid "Assign"
 msgstr ""
 
-#: modules/crm/views/company/single.php:171
+#: modules/crm/views/company/single.php:172
 msgid "Add or remove tags"
 msgstr ""
 
-#: modules/crm/views/company/single.php:184
-#: modules/crm/views/contact/single.php:190
+#: modules/crm/views/company/single.php:185
+#: modules/crm/views/contact/single.php:191
 msgid "Separate tags with commas"
 msgstr ""
 
-#: modules/crm/views/company/single.php:197
+#: modules/crm/views/company/single.php:198
 msgid "Assign a contact"
 msgstr ""
 
-#: modules/crm/views/company/single.php:203
-#: modules/crm/views/contact/single.php:209
+#: modules/crm/views/company/single.php:204
+#: modules/crm/views/contact/single.php:210
 msgid "Assign Contact Groups"
 msgstr ""
 
@@ -28072,7 +28072,7 @@ msgstr ""
 msgid "Edit this Contact"
 msgstr ""
 
-#: modules/crm/views/contact/single.php:92
+#: modules/crm/views/contact/single.php:93
 #: modules/crm/views/js-templates/new-customer.php:155
 #: modules/hrm/views/employee/tab-general.php:113
 #: modules/hrm/views/employee/tab-general.php:302
@@ -28088,13 +28088,13 @@ msgstr ""
 msgid "Date of Birth"
 msgstr ""
 
-#: modules/crm/views/contact/single.php:93
+#: modules/crm/views/contact/single.php:94
 #: modules/hrm/assets/dist-react/573.js:4
 #: modules/hrm/assets/dist-react/785.js:4
 msgid "Age"
 msgstr ""
 
-#: modules/crm/views/contact/single.php:203
+#: modules/crm/views/contact/single.php:204
 msgid "Assign a company"
 msgstr ""
 
@@ -30920,13 +30920,13 @@ msgstr ""
 
 #: modules/hrm/includes/API/V2/LeaveRequestsController.php:398
 #: modules/hrm/includes/FormHandler.php:354
-#: modules/hrm/includes/functions-leave.php:3900
+#: modules/hrm/includes/functions-leave.php:3918
 msgid "Approved from bulk action"
 msgstr ""
 
 #: modules/hrm/includes/API/V2/LeaveRequestsController.php:399
 #: modules/hrm/includes/FormHandler.php:359
-#: modules/hrm/includes/functions-leave.php:3901
+#: modules/hrm/includes/functions-leave.php:3919
 msgid "Rejected from bulk action"
 msgstr ""
 
@@ -32918,324 +32918,324 @@ msgstr ""
 msgid "Get my leave calendar"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:150
+#: modules/hrm/includes/MCP/Catalog.php:153
 msgid "Search HR"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:151
+#: modules/hrm/includes/MCP/Catalog.php:154
 msgid "List employees"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:152
+#: modules/hrm/includes/MCP/Catalog.php:155
 msgid "Count employees"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:153
+#: modules/hrm/includes/MCP/Catalog.php:156
 msgid "Get employee"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:154
+#: modules/hrm/includes/MCP/Catalog.php:157
 msgid "Check employee email"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:155
+#: modules/hrm/includes/MCP/Catalog.php:158
 msgid "Create employee"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:156
+#: modules/hrm/includes/MCP/Catalog.php:159
 msgid "Update employee"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:157
+#: modules/hrm/includes/MCP/Catalog.php:160
 #: modules/hrm/assets/dist-react/employees.js:2
 msgid "Terminate employee"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:158
+#: modules/hrm/includes/MCP/Catalog.php:161
 msgid "Reactivate employee"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:159
+#: modules/hrm/includes/MCP/Catalog.php:162
 msgid "Delete employee"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:160
+#: modules/hrm/includes/MCP/Catalog.php:163
 msgid "Restore employee"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:162
+#: modules/hrm/includes/MCP/Catalog.php:165
 msgid "List job history"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:163
+#: modules/hrm/includes/MCP/Catalog.php:166
 msgid "Add job history entry"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:164
+#: modules/hrm/includes/MCP/Catalog.php:167
 msgid "Delete job history entry"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:166
+#: modules/hrm/includes/MCP/Catalog.php:169
 msgid "List employee notes"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:167
+#: modules/hrm/includes/MCP/Catalog.php:170
 msgid "Add employee note"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:168
+#: modules/hrm/includes/MCP/Catalog.php:171
 msgid "Delete employee note"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:170
+#: modules/hrm/includes/MCP/Catalog.php:173
 msgid "List performance records"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:171
+#: modules/hrm/includes/MCP/Catalog.php:174
 msgid "Add performance record"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:172
+#: modules/hrm/includes/MCP/Catalog.php:175
 msgid "Delete performance record"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:174
+#: modules/hrm/includes/MCP/Catalog.php:177
 msgid "List work experience"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:175
+#: modules/hrm/includes/MCP/Catalog.php:178
 msgid "List education"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:176
+#: modules/hrm/includes/MCP/Catalog.php:179
 msgid "List dependents"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:177
+#: modules/hrm/includes/MCP/Catalog.php:180
 msgid "Get employee permissions"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:192
+#: modules/hrm/includes/MCP/Catalog.php:195
 msgid "List departments"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:193
+#: modules/hrm/includes/MCP/Catalog.php:196
 msgid "Get department"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:194
+#: modules/hrm/includes/MCP/Catalog.php:197
 msgid "Create department"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:195
+#: modules/hrm/includes/MCP/Catalog.php:198
 msgid "Update department"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:196
+#: modules/hrm/includes/MCP/Catalog.php:199
 msgid "Delete department"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:198
+#: modules/hrm/includes/MCP/Catalog.php:201
 msgid "List designations"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:199
+#: modules/hrm/includes/MCP/Catalog.php:202
 msgid "Get designation"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:200
+#: modules/hrm/includes/MCP/Catalog.php:203
 msgid "Create designation"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:201
+#: modules/hrm/includes/MCP/Catalog.php:204
 msgid "Update designation"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:202
+#: modules/hrm/includes/MCP/Catalog.php:205
 msgid "Delete designation"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:204
+#: modules/hrm/includes/MCP/Catalog.php:207
 msgid "List company locations"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:205
+#: modules/hrm/includes/MCP/Catalog.php:208
 msgid "Create company location"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:206
+#: modules/hrm/includes/MCP/Catalog.php:209
 msgid "Get org chart"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:221
+#: modules/hrm/includes/MCP/Catalog.php:224
 msgid "List leave requests"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:228
+#: modules/hrm/includes/MCP/Catalog.php:231
 msgid "Count leave requests"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:229
+#: modules/hrm/includes/MCP/Catalog.php:232
 #: modules/hrm/assets/dist-react/575.js:5
 #: modules/hrm/assets/dist-react/910.js:5
 msgid "Approve leave request"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:230
+#: modules/hrm/includes/MCP/Catalog.php:233
 #: modules/hrm/assets/dist-react/575.js:5
 #: modules/hrm/assets/dist-react/910.js:5
 msgid "Reject leave request"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:231
+#: modules/hrm/includes/MCP/Catalog.php:234
 msgid "Delete leave request"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:233
+#: modules/hrm/includes/MCP/Catalog.php:236
 msgid "Get employee leave"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:234
+#: modules/hrm/includes/MCP/Catalog.php:237
 msgid "Get employee leave policies"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:237
+#: modules/hrm/includes/MCP/Catalog.php:240
 msgid "Check employee leave dates"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:250
+#: modules/hrm/includes/MCP/Catalog.php:253
 msgid "Create leave request"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:261
+#: modules/hrm/includes/MCP/Catalog.php:264
 msgid "Get leave calendar"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:263
+#: modules/hrm/includes/MCP/Catalog.php:266
 msgid "List leave types"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:264
+#: modules/hrm/includes/MCP/Catalog.php:267
 msgid "Create leave type"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:265
+#: modules/hrm/includes/MCP/Catalog.php:268
 msgid "Update leave type"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:266
+#: modules/hrm/includes/MCP/Catalog.php:269
 msgid "Delete leave type"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:268
+#: modules/hrm/includes/MCP/Catalog.php:271
 msgid "List leave policies"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:269
+#: modules/hrm/includes/MCP/Catalog.php:272
 msgid "Get leave policy"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:270
+#: modules/hrm/includes/MCP/Catalog.php:273
 msgid "Get leave policy options"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:271
+#: modules/hrm/includes/MCP/Catalog.php:274
 msgid "Create leave policy"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:272
+#: modules/hrm/includes/MCP/Catalog.php:275
 msgid "Update leave policy"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:273
+#: modules/hrm/includes/MCP/Catalog.php:276
 msgid "Delete leave policy"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:275
+#: modules/hrm/includes/MCP/Catalog.php:278
 msgid "List leave entitlements"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:276
+#: modules/hrm/includes/MCP/Catalog.php:279
 msgid "Grant leave entitlement"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:277
+#: modules/hrm/includes/MCP/Catalog.php:280
 msgid "Delete leave entitlement"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:279
+#: modules/hrm/includes/MCP/Catalog.php:282
 msgid "List holidays"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:280
+#: modules/hrm/includes/MCP/Catalog.php:283
 msgid "Create holiday"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:281
+#: modules/hrm/includes/MCP/Catalog.php:284
 msgid "Update holiday"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:282
+#: modules/hrm/includes/MCP/Catalog.php:285
 msgid "Delete holiday"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:283
+#: modules/hrm/includes/MCP/Catalog.php:286
 msgid "List financial years"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:296
+#: modules/hrm/includes/MCP/Catalog.php:299
 msgid "List announcements"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:297
+#: modules/hrm/includes/MCP/Catalog.php:300
 msgid "Get announcement"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:298
+#: modules/hrm/includes/MCP/Catalog.php:301
 msgid "Create announcement"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:299
+#: modules/hrm/includes/MCP/Catalog.php:302
 msgid "Update announcement"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:300
+#: modules/hrm/includes/MCP/Catalog.php:303
 msgid "Delete announcement"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:301
+#: modules/hrm/includes/MCP/Catalog.php:304
 msgid "Restore announcement"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:314
+#: modules/hrm/includes/MCP/Catalog.php:317
 msgid "Get HR dashboard"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:315
+#: modules/hrm/includes/MCP/Catalog.php:318
 msgid "Get pending request counts"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:316
+#: modules/hrm/includes/MCP/Catalog.php:319
 msgid "Headcount report"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:317
+#: modules/hrm/includes/MCP/Catalog.php:320
 msgid "Age profile report"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:318
+#: modules/hrm/includes/MCP/Catalog.php:321
 msgid "Gender profile report"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:319
+#: modules/hrm/includes/MCP/Catalog.php:322
 msgid "Salary history report"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:320
+#: modules/hrm/includes/MCP/Catalog.php:323
 msgid "Years of service report"
 msgstr ""
 
-#: modules/hrm/includes/MCP/Catalog.php:321
+#: modules/hrm/includes/MCP/Catalog.php:324
 msgid "Leave report"
 msgstr ""
 
@@ -33298,7 +33298,7 @@ msgid "This tool is not available on this site."
 msgstr ""
 
 #. translators: %s: the argument name.
-#: modules/hrm/includes/MCP/RouteTool.php:260
+#: modules/hrm/includes/MCP/RouteTool.php:266
 #: modules/hrm/includes/MCP/Server.php:277
 msgid "Missing required argument: %s"
 msgstr ""
@@ -34460,7 +34460,7 @@ msgstr ""
 msgid "No leave type found with the given id."
 msgstr ""
 
-#: modules/hrm/includes/functions-leave.php:3524
+#: modules/hrm/includes/functions-leave.php:3542
 msgid "Invalid post ID."
 msgstr ""
 
